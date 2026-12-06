@@ -501,7 +501,7 @@ const errMsg=e=>ERR_AR[e?.message]||ERR_AR.server;
 async function api(a,body={}){if(!API_URL)throw new ApiErr("no_api");
   let r;try{r=await fetch(API_URL,{method:"POST",body:JSON.stringify({a,...body})})}catch(e){throw new ApiErr("offline")}
   let j;try{j=await r.json()}catch(e){throw new ApiErr("server")}
-  if(j.error){if(a==="teacher"&&j.error==="wrong_pin"&&TTOKEN&&VIEW!=="teacherLock"){setTeacher(null);toast("انتهت جلستكِ. سجّلي الدخول مرة أخرى.");go("teacherLock");throw new ApiErr("login")}throw new ApiErr(j.error)}
+  if(j.error){if(a==="teacher"&&j.error==="wrong_pin"&&TTOKEN&&VIEW!=="teacherLock"){setTeacher(null);toast("انتهت جلستكِ. سجّلي الدخول مرة أخرى.");go("teacherLock");throw new ApiErr("login")}const er=new ApiErr(j.error);er.j=j;throw er}
   return j}
 const pinOf=s=>S.accounts[s]?.pin||"";
 /* progress sync: changes are sent to the sheet 20 seconds after the last save, and right away when the page is hidden */
@@ -513,8 +513,10 @@ function sheetSummary(){const pr=P();const v=Object.values(pr.M).map(x=>status(x
     sp:Object.keys(pr.PR).filter(k=>pr.PR[k].support).map(k=>D.skills[k]?.ar||k).join("، "),st:pr.streak.count,la:pr.lastActive}}
 async function syncNow(){clearTimeout(syncTimer);syncTimer=null;const p=S.current&&S.profiles[S.current];if(!p||!p.serial||!D)return false;
   try{const j=await api("save",{serial:p.serial,pin:pinOf(p.serial),data:p,report:reportObj(),sum:sheetSummary(),skills:Object.keys(D.skills).map(k=>[k,D.skills[k].ar,secOf(k)])});syncState={at:new Date(),ok:!!j.ok};return !!j.ok}
-  catch(e){syncState={at:new Date(),ok:false};if(e.message==="wrong_login")signOut("تغيّر رمزكِ. ادخلي بالرمز الجديد من معلمتكِ.");return false}}
+  catch(e){syncState={at:new Date(),ok:false};if(e.message==="reset")applyReset(p,e.j?.reset);else if(e.message==="wrong_login")signOut("تغيّر رمزكِ. ادخلي بالرمز الجديد من معلمتكِ.");return false}}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"&&syncTimer)syncNow()});
+/* the teacher reset this student in the sheet: drop the old progress on this device and start fresh */
+function applyReset(p,rs){if(!p||!rs)return;const {id,serial,name,cls}=p;delete S.profiles[id];newProfile(name,cls,{id,serial,resetSeen:rs});toast("صفّرت معلمتكِ تقدمكِ، ستبدئين من جديد.");go("home")}
 function signOut(msg){S.current=null;save();if(msg)toast(msg);go("welcome")}
 const LOGO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>';
 function gateArt(title,text,mood="hello"){
@@ -533,10 +535,10 @@ async function login(s,pin,btn){
   const done=()=>{if(btn&&btn.isConnected){btn.disabled=false;btn.textContent=lab}};
   let j;try{j=await api("load",{serial:s,pin})}catch(e){done();if(e.message==="wrong_login"&&S.accounts[s]){delete S.accounts[s];save()}throw e}
   S.accounts[s]={serial:s,name:j.name,pin};
-  const id="n"+s;const local=S.profiles[id];
+  const id="n"+s;const rs=j.reset||0;if(S.profiles[id]&&(S.profiles[id].resetSeen||0)<rs)delete S.profiles[id];const local=S.profiles[id];
   if(j.data&&(!local||(j.data.savedAt||"")>(local.savedAt||"")))S.profiles[id]={...j.data,id};
   else if(!local)newProfile(j.name,j.cls,{id,serial:s});
-  const p=S.profiles[id];p.name=j.name;p.cls=j.cls;p.serial=s;p.lastActive=today();
+  const p=S.profiles[id];p.resetSeen=Math.max(p.resetSeen||0,rs);p.name=j.name;p.cls=j.cls;p.serial=s;p.lastActive=today();
   S.current=id;save();go("home");
 }
 
@@ -676,7 +678,7 @@ function skillList(sec,clickable=true){
 function wireSkillList(){app.querySelectorAll("[data-sk]").forEach(b=>b.onclick=()=>startSkill(b.dataset.sk))}
 
 /* MCQ screen: one question, right/wrong shown after each answer, «السابق» shows the questions already answered in this session */
-function noteAnswer(q,ok){const pr=P();pr.wrong??={};if(ok)delete pr.wrong[q.id];else pr.wrong[q.id]=today()}
+function noteAnswer(q,ok){const pr=P();pr.wrong??={};if(!ok)pr.wrong[q.id]={d:today(),n:0}}
 function showMCQ(q,o){
   const hist=o.hist||[];let pos=hist.length;
   const order=shuffle([0,1,2,3].filter(i=>q.o[i]!=null&&q.o[i]!==""));
@@ -708,7 +710,7 @@ function showMCQ(q,o){
     $("#flag")&&($("#flag").onclick=()=>flagQ(q,o));
     $("#go").onclick=()=>{
       if(picked==null)return;const ok=picked===q.a;
-      if(!checked){checked=true;noteAnswer(q,ok);hintHtml="";o.onChecked&&o.onChecked(ok,isP?hints:picked);save();draw();
+      if(!checked){checked=true;if(!o.noNote)noteAnswer(q,ok);hintHtml="";o.onChecked&&o.onChecked(ok,isP?hints:picked);save();draw();
         $("#fb").scrollIntoView({behavior:"smooth",block:"nearest"});return}
       hist.push({q,order,picked,ok});o.onAnswer(ok,isP?hints:picked);
     };
@@ -919,14 +921,25 @@ function startReview(k){const pr=P();const qs=shuffle((QBY[k]?.p||[]).filter(q=>
 
 /* ============ my mistakes: every question answered wrongly, until it is answered correctly ============ */
 function wrongIds(f){const pr=P();return Object.keys(pr.wrong||{}).filter(id=>QID[id]&&!pr.flags.includes(id)&&(!f||(f.length===2?secOf(QID[id].s)===f:QID[id].s===f)))}
-function runMistakes(f,back){
-  const ids=shuffle(wrongIds(f));if(!ids.length){toast("لا توجد أخطاء هنا. أحسنتِ!");return go("mistakes")}
-  const hist=[];let i=0,c=0;
-  const next=()=>{if(i>=ids.length)return done();const q=QID[ids[i]];
-    showMCQ(q,{mode:"practice",title:"أعيدي حل أخطائي",progress:i/ids.length,progressText:`${i+1} / ${ids.length}`,hist,
-      onExit:()=>go("mistakes"),onSkip:()=>{ids.splice(i,1);next()},onChecked:ok=>{if(ok)c++;P().seen[q.id]=(P().seen[q.id]||0)+1},onAnswer:()=>{i++;next()}})};
-  const done=()=>{const left=wrongIds(f).length;
-    app.innerHTML=`<div class="card pop">${ara(`صحّحتِ <b class="en">${c} / ${ids.length}</b> من أخطائكِ. ${left?`بقي <b>${left}</b> ${left===1?"سؤال":"أسئلة"} في «أخطائي»، جرّبيها مرة أخرى لاحقاً.`:"لا توجد أخطاء متبقية هنا. أحسنتِ!"}`,left?"cheer":"party")}
+function runMistakes(f){
+  /* each mistake is practised with NEW questions on the same skill (approved practice bank, never mastery questions);
+     it leaves «أخطائي» after two new questions in a row are right (teacher's decision 2026-12-06) */
+  const pr=P();for(const x in pr.wrong||{})if(typeof pr.wrong[x]!=="object")pr.wrong[x]={d:pr.wrong[x],n:0};const ids=shuffle(wrongIds(f));if(!ids.length){toast("لا توجد أخطاء هنا. أحسنتِ!");return go("mistakes")}
+  const hist=[],used=new Set(Object.keys(pr.wrong));let i=0,tries=0,cleared=0,asked=0;
+  const pickNew=k=>{const pool=(QBY[k]?.p||[]).filter(q=>!pr.flags.includes(q.id));const fresh=pool.filter(q=>!used.has(q.id));
+    return shuffle(fresh.length?fresh:pool.filter(q=>!pr.wrong[q.id])).sort((a,b)=>(pr.seen[a.id]||0)-(pr.seen[b.id]||0))[0]};
+  const next=()=>{
+    if(i>=ids.length)return done();
+    const id=ids[i];const e=pr.wrong[id];if(!e){i++;tries=0;return next()}
+    const k=QID[id].s;const q=pickNew(k);if(!q){i++;tries=0;return next()}
+    used.add(q.id);const n=+e.n||0;
+    showMCQ(q,{mode:"practice",noNote:true,title:`أخطائي · ${D.skills[k].ar}`,progress:i/ids.length,progressText:`الخطأ ${i+1} من ${ids.length} · صحيحة متتالية: ${n} / 2`,hist,
+      onExit:()=>go("mistakes"),onSkip:next,
+      onChecked:ok=>{asked++;tries++;pr.seen[q.id]=(pr.seen[q.id]||0)+1;
+        if(ok){e.n=n+1;if(e.n>=2){delete pr.wrong[id];cleared++;toast("أتقنتِ هذا الخطأ! خرج من «أخطائي».")}}else e.n=0},
+      onAnswer:()=>{if(!pr.wrong[id]||tries>=4){i++;tries=0}next()}})};
+  const done=()=>{const left=wrongIds(f).length;save();
+    app.innerHTML=`<div class="card pop">${ara(`حللتِ <b class="en">${asked}</b> ${asked===1?"سؤالاً جديداً":"أسئلة جديدة"}، وأتقنتِ <b class="en">${cleared}</b> من <b class="en">${ids.length}</b> ${ids.length===1?"خطأ":"أخطاء"}. ${left?`بقي <b>${left}</b> في «أخطائي»، جرّبيها مرة أخرى لاحقاً.`:"لا توجد أخطاء متبقية هنا. أحسنتِ!"}`,left?"cheer":"party")}
      <div class="row">${left?`<button class="btn" id="ag" type="button">أعيدي حل أخطائي</button>`:""}<button class="btn ghost" id="mm" type="button">أخطائي</button><button class="btn ghost" id="hm" type="button">رحلتي</button></div></div>`;
     $("#ag")&&($("#ag").onclick=()=>runMistakes(f));$("#mm").onclick=()=>go("mistakes");$("#hm").onclick=()=>go("home")};
   next();
@@ -935,7 +948,7 @@ function mistakesBtn(f){return wrongIds(f).length?`<button class="btn soft" id="
 function wireMistakesBtn(){const b=$("#wr");if(b)b.onclick=()=>runMistakes(b.dataset.wf||null)}
 VIEWS.mistakes=()=>{
   const all=wrongIds();const bySk={};all.forEach(id=>{const k=QID[id].s;bySk[k]=(bySk[k]||0)+1});
-  app.innerHTML=`<div class="card pop">${ara(all.length?`عندكِ ${all.length===1?"سؤال واحد أخطأتِ فيه":`<b>${all.length}</b> أسئلة أخطأتِ فيها`}. حين تحلّين السؤال صحيحاً يخرج من القائمة.`:"لا توجد أسئلة أخطأتِ فيها. كل سؤال تخطئين فيه يظهر هنا لتعيدي حله.",all.length?"hello":"party","sm")}
+  app.innerHTML=`<div class="card pop">${ara(all.length?`عندكِ ${all.length===1?"سؤال واحد أخطأتِ فيه":`<b>${all.length}</b> أسئلة أخطأتِ فيها`}. لكل خطأ تحلّين أسئلة جديدة على الفكرة نفسها، ويخرج من القائمة بعد سؤالين صحيحين متتاليين.`:"لا توجد أسئلة أخطأتِ فيها. كل سؤال تخطئين فيه يظهر هنا لتعيدي حله.",all.length?"hello":"party","sm")}
    ${all.length?`<button class="btn" id="wr" type="button">أعيدي حل أخطائي (${all.length})</button>`:""}</div>
   ${["GR","VO","OR"].filter(s=>all.some(id=>secOf(QID[id].s)===s)).map(s=>`<div class="card"><div class="row"><h3 style="flex:1">${SEC[s]}</h3><button class="btn soft small" type="button" data-ms="${s}">أعيدي حل أخطاء ${SEC[s]} (${wrongIds(s).length})</button></div>
    <div class="skills">${Object.keys(bySk).filter(k=>secOf(k)===s).sort((a,b)=>bySk[b]-bySk[a]).map(k=>`<button class="skill" type="button" data-mk="${k}"><span class="dot d-${stOf(k)}"></span><span class="nm">${esc(D.skills[k].ar)}${D.skills[k].unit?` <span class="muted small">· الوحدة ${D.skills[k].unit}</span>`:""}</span><span class="chip st-nm">${bySk[k]}</span></button>`).join("")}</div></div>`).join("")}`;
@@ -1137,7 +1150,7 @@ new MutationObserver(()=>{for(const c of document.querySelectorAll(".stack td:no
   go(S.current?"home":"welcome");
   /* the teacher may have removed the student or changed her code: check quietly */
   const p=S.current&&P();
-  if(p)api("login",{serial:p.serial,pin:pinOf(p.serial)}).then(j=>{if(j.name!==p.name||j.cls!==p.cls){p.name=j.name;p.cls=j.cls;save();if(VIEW==="home")render()}})
+  if(p)api("login",{serial:p.serial,pin:pinOf(p.serial)}).then(j=>{if((j.reset||0)>(p.resetSeen||0))return applyReset(p,j.reset);if(j.name!==p.name||j.cls!==p.cls){p.name=j.name;p.cls=j.cls;save();if(VIEW==="home")render()}})
     .catch(e=>{if(e.message==="wrong_login"){delete S.accounts[p.serial];signOut("تغيّر رمزكِ. ادخلي بالرمز الجديد من معلمتكِ.")}});
 })();
 </script>
