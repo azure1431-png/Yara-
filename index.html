@@ -11,31 +11,34 @@
    TYPE Baloo Bhaijaan 2 display + Readex Pro text, Nunito for English
    LAYOUT laptop: berry sidebar on the right, hero band, card grid; phone: slim top bar, hero, cards, bottom tab bar */
 :root{
-  --bg:#FFFFFF; --surface:#FFFFFF; --sunk:#F9EFF4; --ink:#2A1631; --muted:#6E5A74; --line:#EFDFE8;
-  --accent:#D6336C; --accent-ink:#FFFFFF; --accent-soft:#FDE6EF; --accent-deep:#A81E52;
-  --teal:#0E8F8F; --teal-soft:#DDF3F1; --sun:#FFB627; --sun-soft:#FFF3D6;
-  --good:#1B9555; --good-soft:#E1F5E9; --warn:#B86E00; --warn-soft:#FFF0D2; --bad:#D63A45; --bad-soft:#FDE5E7; --gray:#B3A6B8; --gray-soft:#F4EEF5;
-  --c-gr:#D6336C; --c-vo:#0E8F8F; --c-or:#7A4BD0; --c-rc:#EE7A1C; --c-co:#2E6BDE;
-  --side:#D6336C; --side-ink:#FFF4F8; --side-mute:#FFD0E0;
+  --bg:#F3F6FC; --surface:#FFFFFF; --sunk:#EEF2FD; --ink:#16213E; --muted:#6B7390; --line:#E3E8F3;
+  --accent:#1F4FD8; --accent-ink:#FFFFFF; --accent-soft:#E6EDFF; --accent-deep:#123AA8;
+  --teal:#0E9AA7; --teal-soft:#DDF4F6; --sun:#FFB627; --sun-soft:#FFF3D6;
+  --good:#18A957; --good-soft:#E6F7EE; --warn:#B86E00; --warn-soft:#FFF0D2; --bad:#D63A45; --bad-soft:#FDE5E7; --gray:#B3B9CC; --gray-soft:#EEF1F7;
+  --c-gr:#1F4FD8; --c-vo:#18A957; --c-or:#7A4DDB; --c-rc:#F08A1C; --c-co:#0E9AA7;
+  --side:#FFFFFF; --side-ink:#16213E; --side-mute:#6B7390; --navy:#0F2A6B;
+  --hero:radial-gradient(circle at 15% 20%,#4C7DFF 0,transparent 40%),linear-gradient(120deg,#123AA8,#1F4FD8 55%,#3B6CF6);
   --skin:#F4D3B8; --hijab:#1E6B78; --top:#C2185B; --cheek:#F2A7A7;
   --ar:"Readex Pro","Segoe UI",Tahoma,system-ui,sans-serif; --disp:"Baloo Bhaijaan 2","Readex Pro",system-ui,sans-serif; --en:"Nunito","Segoe UI",system-ui,sans-serif;
   --r:20px; --shadow:0 1px 0 rgba(42,22,49,.04),0 6px 18px -8px rgba(42,22,49,.14);
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#160F1B; --surface:#211828; --sunk:#2C2035; --ink:#F7EDF4; --muted:#BBA8C0; --line:#3B2C44;
-  --accent:#FF6B9A; --accent-ink:#1A0F16; --accent-soft:#40192C; --accent-deep:#FF8DB2;
-  --teal:#3CCAC2; --teal-soft:#113634; --sun:#FFC24D; --sun-soft:#3A2D10;
-  --good:#4FD48B; --good-soft:#123826; --warn:#F5B14F; --warn-soft:#3A2A10; --bad:#F2737A; --bad-soft:#3E1A20; --gray:#6E5F78; --gray-soft:#2A2132;
-  --c-gr:#FF6B9A; --c-vo:#3CCAC2; --c-or:#A985F0; --c-rc:#FF9D4D; --c-co:#6E9BFF;
-  --side:#2A1531; --side-ink:#F7EDF4; --side-mute:#C9A9C9; --shadow:0 1px 0 rgba(0,0,0,.3); color-scheme:dark}}
+  --bg:#0E1424; --surface:#172036; --sunk:#1F2A45; --ink:#EEF2FF; --muted:#A7B0CC; --line:#2A3656;
+  --accent:#6E95FF; --accent-ink:#0B1226; --accent-soft:#1C2A52; --accent-deep:#4C74E8;
+  --teal:#3CCAD4; --teal-soft:#113539; --sun:#FFC24D; --sun-soft:#3A2D10;
+  --good:#4FD48B; --good-soft:#123826; --warn:#F5B14F; --warn-soft:#3A2A10; --bad:#F2737A; --bad-soft:#3E1A20; --gray:#5E6886; --gray-soft:#222C45;
+  --c-gr:#6E95FF; --c-vo:#4FD48B; --c-or:#A985F0; --c-rc:#FF9D4D; --c-co:#3CCAD4;
+  --side:#172036; --side-ink:#EEF2FF; --side-mute:#A7B0CC; --navy:#0A1630; --shadow:0 1px 0 rgba(0,0,0,.3); color-scheme:dark;
+  --hero:linear-gradient(120deg,#13286B,#1B3A9A 60%,#2950C8)}}
 :root[data-theme="dark"]{
-  --bg:#160F1B; --surface:#211828; --sunk:#2C2035; --ink:#F7EDF4; --muted:#BBA8C0; --line:#3B2C44;
-  --accent:#FF6B9A; --accent-ink:#1A0F16; --accent-soft:#40192C; --accent-deep:#FF8DB2;
-  --teal:#3CCAC2; --teal-soft:#113634; --sun:#FFC24D; --sun-soft:#3A2D10;
-  --good:#4FD48B; --good-soft:#123826; --warn:#F5B14F; --warn-soft:#3A2A10; --bad:#F2737A; --bad-soft:#3E1A20; --gray:#6E5F78; --gray-soft:#2A2132;
-  --c-gr:#FF6B9A; --c-vo:#3CCAC2; --c-or:#A985F0; --c-rc:#FF9D4D; --c-co:#6E9BFF;
-  --side:#2A1531; --side-ink:#F7EDF4; --side-mute:#C9A9C9; --shadow:0 1px 0 rgba(0,0,0,.3); color-scheme:dark}
+  --bg:#0E1424; --surface:#172036; --sunk:#1F2A45; --ink:#EEF2FF; --muted:#A7B0CC; --line:#2A3656;
+  --accent:#6E95FF; --accent-ink:#0B1226; --accent-soft:#1C2A52; --accent-deep:#4C74E8;
+  --teal:#3CCAD4; --teal-soft:#113539; --sun:#FFC24D; --sun-soft:#3A2D10;
+  --good:#4FD48B; --good-soft:#123826; --warn:#F5B14F; --warn-soft:#3A2A10; --bad:#F2737A; --bad-soft:#3E1A20; --gray:#5E6886; --gray-soft:#222C45;
+  --c-gr:#6E95FF; --c-vo:#4FD48B; --c-or:#A985F0; --c-rc:#FF9D4D; --c-co:#3CCAD4;
+  --side:#172036; --side-ink:#EEF2FF; --side-mute:#A7B0CC; --navy:#0A1630; --shadow:0 1px 0 rgba(0,0,0,.3); color-scheme:dark;
+  --hero:linear-gradient(120deg,#13286B,#1B3A9A 60%,#2950C8)}
 *{box-sizing:border-box;min-width:0}
 html,body{background:var(--bg)}
 body{color:var(--ink);font-family:var(--ar);font-size:16.5px;line-height:1.7;margin:0;overflow-x:clip}
@@ -47,33 +50,41 @@ p{margin:0}
 
 /* shell */
 .shell{display:flex;min-height:100vh}
-.side{width:252px;flex:none;background:var(--side);color:var(--side-ink);padding:22px 14px;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;color:inherit;font-family:var(--ar);text-align:right;padding:0 6px}
-.logo .mk{width:44px;height:44px;border-radius:14px;background:var(--sun);display:grid;place-items:center;flex:none;color:#2A1631;transform:rotate(-6deg)}
+.side{width:252px;flex:none;background:var(--side);color:var(--side-ink);border-inline-start:1px solid var(--line);padding:20px 14px;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;color:inherit;font-family:var(--ar);text-align:right;padding:0 6px 6px}
+.logo .mk{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#1F4FD8,#3B6CF6);display:grid;place-items:center;flex:none;color:#fff}
 .logo .mk svg{width:24px;height:24px}
-.logo b{display:block;font-family:var(--disp);font-size:24px;font-weight:800;line-height:1}
-.logo small{display:block;font-size:12.5px;color:var(--side-mute);font-weight:500}
+.logo b{display:block;font-family:var(--disp);font-size:21px;font-weight:800;line-height:1.15}
+.logo small{display:block;font-size:11.5px;white-space:nowrap;color:var(--side-mute);font-weight:500}
 .nav{display:flex;flex-direction:column;gap:3px}
-.nav .grp{font-size:13px;font-weight:600;color:var(--side-mute);padding:10px 12px 2px}
-.nav button{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;color:var(--side-ink);font-family:var(--ar);font-size:15.5px;font-weight:500;padding:9px 12px;border-radius:14px;cursor:pointer;text-align:right;white-space:nowrap}
-.nav button svg{width:20px;height:20px;flex:none}
-.nav button:hover{background:rgba(255,255,255,.12)}
-.nav button.on{background:#fff;color:#A81E52;font-weight:700}
-:root[data-theme="dark"] .nav button.on{background:var(--accent);color:var(--accent-ink)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .nav button.on{background:var(--accent);color:var(--accent-ink)}}
+.nav .grp{font-size:12.5px;font-weight:600;color:var(--side-mute);padding:10px 12px 2px}
+.nav button{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;color:var(--side-ink);font-family:var(--ar);font-size:15px;font-weight:500;padding:9px 12px;border-radius:12px;cursor:pointer;text-align:right;white-space:nowrap}
+.nav button svg{width:20px;height:20px;flex:none;color:var(--muted)}
+.nav button:hover{background:var(--sunk)}
+.nav button.on{background:var(--accent);color:#fff;font-weight:700}
+.nav button.on svg{color:#fff}
+:root[data-theme="dark"] .nav button.on{color:var(--accent-ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .nav button.on{color:var(--accent-ink)}}
 .nav button .lk{margin-inline-start:auto;opacity:.7;width:14px;height:14px}
 .nav .sw{width:10px;height:10px;border-radius:3px;flex:none;margin-inline:5px}
-.quote{margin-top:auto;border-radius:18px;padding:14px;background:rgba(255,255,255,.12);display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-weight:600;font-size:14.5px}
-.quote svg.fig{width:66px;height:74px}
-.main{flex:1;display:flex;flex-direction:column}
-.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.quote{margin-top:auto;border-radius:16px;padding:14px;background:var(--accent-soft);display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;font-size:12.5px;color:var(--muted)}
+.quote b{font-family:var(--disp);font-size:16px;color:var(--navy)}
+:root[data-theme="dark"] .quote b{color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .quote b{color:var(--ink)}}
+.quote svg.fig{width:80px;height:90px}
+.main{flex:1;display:flex;flex-direction:column;min-height:100vh}
+.foot{margin-top:auto;background:var(--navy);color:#DCE4FF;display:flex;flex-wrap:wrap;gap:4px 26px;justify-content:center;padding:12px 20px;font-size:13.5px;text-align:center}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top-in{display:flex;align-items:center;gap:12px;padding-block:12px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.top h1{font-size:24px}
-.top .crumb{color:var(--muted);font-size:14px}
-.who{margin-inline-start:auto;color:var(--muted);font-size:15px;display:flex;gap:10px;align-items:center}
-.avatar{width:36px;height:36px;border-radius:12px;background:var(--sun);color:#2A1631;display:grid;place-items:center;font-weight:800;flex:none;font-family:var(--disp)}
+.top h1{font-size:23px;color:var(--navy)}
+:root[data-theme="dark"] .top h1{color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .top h1{color:var(--ink)}}
+.top .crumb{color:var(--muted);font-size:13.5px}
+.who{margin-inline-start:auto;color:var(--muted);font-size:13px;display:flex;gap:10px;align-items:center}
+.who .nm b{display:block;color:var(--ink);font-size:14.5px;line-height:1.3}
+.avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#1F4FD8,#7A4DDB);color:#fff;display:grid;place-items:center;font-weight:800;flex:none;font-family:var(--disp)}
 .brand{display:none;align-items:center;gap:8px;background:none;border:0;padding:0;cursor:pointer;color:var(--ink);font-family:var(--disp);font-size:22px;font-weight:800}
-.brand .mk{width:34px;height:34px;border-radius:11px;background:var(--accent);color:#fff;display:grid;place-items:center;transform:rotate(-6deg)}
+.brand .mk{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#1F4FD8,#3B6CF6);color:#fff;display:grid;place-items:center}
 .brand .mk svg{width:20px;height:20px}
 .wrap{width:100%;max-width:880px;margin:0 auto;padding-block:22px 60px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:18px}
 .wrap.wide{max-width:1240px}
@@ -81,24 +92,53 @@ p{margin:0}
 body.bare .side,body.bare .top,body.bare .tabbar{display:none!important}
 body.bare .wrap{max-width:1100px;padding-top:0}
 
-/* hero band */
-.hero{position:relative;overflow:hidden;border-radius:28px;background:var(--accent);color:#fff;padding:clamp(20px,3.4vw,34px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
-:root[data-theme="dark"] .hero{background:#5A1B3C}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{background:#5A1B3C}}
-.hero::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:#E8578A;inset-inline-start:-110px;bottom:-190px;opacity:.55}
-.hero::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;border:22px solid var(--sun);inset-inline-end:28%;top:-95px;opacity:.9}
+/* hero band (blue) */
+.hero{position:relative;overflow:hidden;border-radius:20px;background:var(--hero);color:#fff;padding:clamp(20px,3vw,30px);min-height:210px;display:flex;align-items:center}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.18) 1px,transparent 1px);background-size:18px 18px;opacity:.5}
 .hero>*{position:relative;z-index:1}
-.hero h1,.hero h2{color:#fff;font-size:clamp(26px,4vw,38px);line-height:1.15}
-.hero p{color:#FFE7F0;font-size:16.5px;max-width:52ch}
-.hero .btn{background:#fff;color:#A81E52}
+.hero-l{display:flex;flex-direction:column;gap:12px;max-width:54%}
+.hero h1,.hero h2{color:#fff;font-size:clamp(24px,3vw,30px);line-height:1.2}
+.hero p{color:#DCE4FF;font-size:16px;max-width:52ch}
+.hero .btn{background:#fff;color:#1F4FD8;box-shadow:0 3px 0 rgba(0,0,0,.18)}
 .hero .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
-.hero .ara-big{width:150px;height:170px}
-.hero .ring-big{width:150px;height:150px}
 .hero .meter{height:10px;background:rgba(255,255,255,.25);border-radius:99px;overflow:hidden;max-width:420px}
 .hero .meter i{display:block;height:100%;background:var(--sun);border-radius:99px}
-.hero-l{display:flex;flex-direction:column;gap:12px}
-@media (max-width:620px){.hero{grid-template-columns:1fr;border-radius:24px}.hero .hero-r{display:flex;justify-content:center;order:-1}.hero .ara-big{width:112px;height:126px}.hero .ring-big{width:124px;height:124px}.hero::after{inset-inline-end:-40px}}
+.hero .fig{position:absolute;inset-inline-end:14px;bottom:-6px;width:170px;height:190px;z-index:1}
+.hero .float{position:absolute;inset-inline-end:200px;background:#fff;color:#16213E;border-radius:14px;padding:8px 14px;box-shadow:0 8px 24px rgba(10,30,90,.25);font-size:12.5px;z-index:2;min-width:120px}
+.hero .float b{display:block;font:800 22px var(--en);color:#1F4FD8;direction:ltr;text-align:right}
+.hero .f1{top:24px}.hero .f2{top:104px}
+@media (max-width:1100px) and (min-width:901px){.hero .float{display:none}.hero-l{max-width:62%}}
+@media (max-width:900px){.hero-l{max-width:100%}.hero .fig,.hero .float{display:none}.hero{min-height:0;border-radius:18px}}
 
+/* home dashboard */
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:18px;align-items:start}
+.hcol{display:flex;flex-direction:column;gap:18px;min-width:0}
+.actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.act{border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px;background:color-mix(in srgb,var(--ac) 11%,var(--surface))}
+.act .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:#fff;background:var(--ac)}
+.act .ic svg{width:22px;height:22px}
+.act h3{font-size:16.5px}.act p{font-size:13.5px;color:var(--muted);flex:1;line-height:1.6}
+.act .btn{background:var(--ac);color:#fff;box-shadow:none;min-height:40px;font-size:14.5px;padding:6px 10px;border-radius:10px}
+.a1{--ac:#1F4FD8}.a2{--ac:#18A957}.a3{--ac:#7A4DDB}.a4{--ac:#F08A1C}
+.card h3 .lnk{margin-inline-start:auto}
+.hd3{display:flex;align-items:center;gap:6px}
+.prof{align-items:center;text-align:center;gap:4px}
+.prof .avatar{width:64px;height:64px;font-size:26px}
+.prof .bar{height:8px;border-radius:5px;background:var(--sunk);overflow:hidden;align-self:stretch}.prof .bar i{display:block;height:100%;background:var(--accent)}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{display:flex;align-items:center;gap:10px;font-size:14px;background:none;border:0;padding:0;font-family:var(--ar);color:var(--ink);text-align:right;width:100%;cursor:pointer}
+.item:disabled{cursor:default}
+.item .d{width:42px;height:42px;border-radius:10px;background:var(--sunk);color:var(--accent);display:grid;place-items:center;font-weight:800;flex:none;font-family:var(--en);line-height:1.05;text-align:center;font-size:15px}
+.item .d small{font-size:10px}
+.item .tx{flex:1;min-width:0}.item .tx b{display:block}.item .tx span{color:var(--muted);font-size:12.5px}
+.c-g{background:var(--good-soft);color:var(--good)}.c-o{background:#FFF1E2;color:#C2650A}.c-p{background:#F1EBFD;color:#6A3DCB}
+:root[data-theme="dark"] .c-o{background:#3A2A10;color:#FF9D4D} :root[data-theme="dark"] .c-p{background:#2A2145;color:#A985F0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .c-o{background:#3A2A10;color:#FF9D4D}:root:not([data-theme="light"]) .c-p{background:#2A2145;color:#A985F0}}
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px}
+.line svg{width:100%;height:auto;display:block}
+@media (max-width:1300px){.hgrid{grid-template-columns:minmax(0,1fr)}.hgrid>.hcol:last-child{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}}
+@media (max-width:1000px){.actions{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.actions{gap:10px}.act{padding:13px}.act .ic{width:38px;height:38px}.act h3{font-size:15.5px}}
 /* cards & basics */
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
 .card.tint{background:var(--sunk);border-color:transparent;box-shadow:none}
@@ -243,13 +283,11 @@ ul.clean{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;g
 
 /* login & registration */
 .gate{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:100svh;margin-inline:calc(-1 * max(18px,env(safe-area-inset-left,0px)))}
-.gate-art{position:relative;overflow:hidden;background:var(--accent);color:#fff;padding:clamp(24px,5vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
-:root[data-theme="dark"] .gate-art{background:#5A1B3C}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .gate-art{background:#5A1B3C}}
+.gate-art{position:relative;overflow:hidden;background:var(--hero);color:#fff;padding:clamp(24px,5vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
 .gate-art .scene{position:absolute;inset:0;width:100%;height:100%}
 .gate-art>*:not(.scene){position:relative;z-index:1}
 .gate-art h1{font-size:clamp(34px,5vw,56px);line-height:1.05;color:#fff}
-.gate-art p{color:#FFE7F0;max-width:34ch;font-size:17px}
+.gate-art p{color:#DCE4FF;max-width:34ch;font-size:17px}
 .gate-art .brandline{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-size:22px;font-weight:800}
 .gate-art .brandline .mk{width:42px;height:42px;border-radius:14px;background:var(--sun);color:#2A1631;display:grid;place-items:center;transform:rotate(-6deg)}
 .gate-art .brandline .mk svg{width:24px;height:24px}
@@ -290,19 +328,22 @@ ul.clean{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;g
  .top-in{padding-block:10px}
  .top h1{font-size:19px}
  .top .crumb{display:none}
- .wrap{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+ .wrap{padding-bottom:26px}
  .tabbar{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;position:fixed;inset:auto 0 0;z-index:20;background:var(--surface);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -8px 20px -14px rgba(42,22,49,.35)}
  .tabbar button{display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;color:var(--muted);font-family:var(--ar);font-size:12px;font-weight:600;padding:6px 2px;border-radius:14px;cursor:pointer;min-height:52px}
  .tabbar button svg{width:22px;height:22px}
- .tabbar button.on{color:var(--accent);background:var(--accent-soft)}
+ .tabbar button.on{color:#fff;background:var(--accent)}
+ .main{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+ body.bare .main{padding-bottom:0}
+ .foot{font-size:12.5px;padding:10px 14px}
 }
-@media (max-width:480px){.who .nm{display:none}h1{font-size:24px}.qstem{font-size:19px}.barrow{grid-template-columns:90px 1fr 54px}.ara svg.fig{width:70px;height:80px}.match{grid-template-columns:1fr}.secs{grid-template-columns:1fr 1fr;gap:10px}.sec{padding:14px 12px}.sec .nm{font-size:17px}.sec .mk{display:none}}
+@media (max-width:480px){h1{font-size:24px}.who .btn{padding:4px 10px}.qstem{font-size:19px}.barrow{grid-template-columns:90px 1fr 54px}.ara svg.fig{width:70px;height:80px}.match{grid-template-columns:1fr}.secs{grid-template-columns:1fr 1fr;gap:10px}.sec{padding:14px 12px}.sec .nm{font-size:17px}.sec .mk{display:none}}
 @media (prefers-reduced-motion:no-preference){.pop{animation:pop .35s ease-out}@keyframes pop{from{transform:translateY(6px);opacity:.6}to{transform:none;opacity:1}}}
 </style>
 
 <div class="shell">
 <aside class="side" aria-label="القائمة">
-  <button class="logo" id="logo" type="button"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><span><b>يارا</b><small>الاختبار المركزي · ثاني متوسط</small></span></button>
+  <button class="logo" id="logo" type="button"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><span><b>منصة يارا</b><small>الاختبار النهائي · ثاني متوسط</small></span></button>
   <nav class="nav" id="nav"></nav>
   <div class="quote" id="quote"></div>
 </aside>
@@ -311,6 +352,7 @@ ul.clean{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;g
   <main class="wrap" id="app" aria-live="polite">
     <div class="card"><div class="ara"><svg class="fig" viewBox="0 0 120 136"></svg><div class="bubble">جاري تحميل المنصة…</div></div></div>
   </main>
+  <footer class="foot"><span>منصة يارا · <span class="en">Super Goal 2</span></span><span>إعداد المعلمة: نوال السريحي</span></footer>
 </div>
 </div>
 <nav class="tabbar" id="tabbar" aria-label="التنقل"></nav>
@@ -405,9 +447,9 @@ function markTaskDone(k){const pr=P(),t=pr.task;if(!t||t.date!==today())return;i
 let VIEW="welcome", ARG=null;
 function go(v,a=null){if(v!=="pending")clearInterval(window.__poll);VIEW=v;ARG=a;render();window.scrollTo({top:0})}
 $("#brand").onclick=()=>go(S.current?"home":"welcome");$("#logo").onclick=()=>go(S.current?"home":"welcome");
-const IC={home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/>',diag:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',GR:'<path d="M4 5h11a4 4 0 0 1 4 4v10H8a4 4 0 0 1-4-4z"/><path d="M8 9h7M8 13h5"/>',VO:'<path d="M4 6h7v12H4zM13 6h7v12h-7z"/>',OR:'<path d="M4 18l6-12 6 12M6.5 13h7"/><path d="M17 8l3 3-6 6h-3v-3z"/>',RC:'<path d="M2 6c4-2 7-2 10 0v13c-3-2-6-2-10 0zM22 6c-4-2-7-2-10 0v13c3-2 6-2 10 0z"/>',CO:'<path d="M14 4l6 6-11 11H3v-6z"/>',mock:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/>',report:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',users:'<circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6"/><path d="M16 4a4 4 0 0 1 0 8M22 21c0-3-1.5-5-4-5.6"/>',cls:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/>',pen:'<path d="M4 20h16M6 16l10-10 3 3-10 10H6z"/>',add:'<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',lock:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',check:'<path d="M20 6L9 17l-5-5"/>',flame:'<path d="M12 22c4 0 7-3 7-7 0-5-4-7-5-12-2 3-6 5-6 9a3 3 0 0 1-2-2c-1 1-1 3-1 5 0 4 3 7 7 7z"/>',alert:'<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/>'};
+const IC={home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/>',diag:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',GR:'<path d="M4 5h11a4 4 0 0 1 4 4v10H8a4 4 0 0 1-4-4z"/><path d="M8 9h7M8 13h5"/>',VO:'<path d="M4 6h7v12H4zM13 6h7v12h-7z"/>',OR:'<path d="M4 18l6-12 6 12M6.5 13h7"/><path d="M17 8l3 3-6 6h-3v-3z"/>',RC:'<path d="M2 6c4-2 7-2 10 0v13c-3-2-6-2-10 0zM22 6c-4-2-7-2-10 0v13c3-2 6-2 10 0z"/>',CO:'<path d="M14 4l6 6-11 11H3v-6z"/>',mock:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/>',report:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',users:'<circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6"/><path d="M16 4a4 4 0 0 1 0 8M22 21c0-3-1.5-5-4-5.6"/>',cls:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/>',pen:'<path d="M4 20h16M6 16l10-10 3 3-10 10H6z"/>',add:'<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',lock:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',check:'<path d="M20 6L9 17l-5-5"/>',flame:'<path d="M12 22c4 0 7-3 7-7 0-5-4-7-5-12-2 3-6 5-6 9a3 3 0 0 1-2-2c-1 1-1 3-1 5 0 4 3 7 7 7z"/>',alert:'<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/>',redo:'<path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/><path d="M12 8v4l3 2"/>',out:'<path d="M15 4h4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-4"/><path d="M10 8l-4 4 4 4M6 12h10"/>'};
 const icon=(k,c="")=>`<svg class="${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
-const TITLES={welcome:["منصة يارا","الاستعداد لاختبار اللغة الإنجليزية المركزي"],register:["التسجيل",""],pending:["بانتظار الاعتماد",""],home:["رحلتي","نظرة عامة على تقدمكِ"],diagHub:["الاختبار التشخيصي","خمسة أجزاء بأي ترتيب"],diagRun:["الاختبار التشخيصي",""],diagReading:["الاختبار التشخيصي","الفهم القرائي"],diagResult:["خريطة المهارات","نتيجة التشخيص"],section:["",""],lesson:["الشرح","مع يارا"],practice:["التدريب","مع يارا"],mastery:["اختبار الإتقان",""],writing:["التعبير","Guided Composition"],mock:["اختبار تجريبي","بصيغة الاختبار المركزي"],mockResult:["نتيجة الاختبار التجريبي",""],mockReview:["مراجعة الإجابات",""],report:["تقريري لمعلمتي",""],teacherLock:["صفحة المعلمة",""],teacher:["لوحة المعلمة","متابعة تقدم الطالبات"],teacherStudent:["تقرير طالبة",""]};
+const TITLES={welcome:["منصة يارا","الاستعداد لاختبار اللغة الإنجليزية النهائي"],register:["التسجيل",""],pending:["بانتظار الاعتماد",""],home:["رحلتي","نظرة عامة على تقدمكِ"],diagHub:["الاختبار التشخيصي","خمسة أجزاء بأي ترتيب"],diagRun:["الاختبار التشخيصي",""],diagReading:["الاختبار التشخيصي","الفهم القرائي"],diagResult:["خريطة المهارات","نتيجة التشخيص"],section:["",""],lesson:["الشرح","مع يارا"],practice:["التدريب","مع يارا"],mastery:["اختبار الإتقان",""],writing:["التعبير","Guided Composition"],mock:["اختبار تجريبي","بصيغة الاختبار النهائي"],mockResult:["نتيجة الاختبار التجريبي",""],mockReview:["مراجعة الإجابات",""],mistakes:["أخطائي","أعيدي حل الأسئلة التي أخطأتِ فيها"],report:["تقريري لمعلمتي",""],teacherLock:["صفحة المعلمة",""],teacher:["لوحة المعلمة","متابعة تقدم الطالبات"],teacherStudent:["تقرير طالبة",""]};
 const BARE=["welcome","register","pending","blocked","teacherLock"];
 const LEARN_VIEWS=["section","lesson","practice","mastery","writing"];
 const first=n=>String(n||"").trim().split(/\s+/)[0]||"";
@@ -416,19 +458,19 @@ function header(){
   document.body.classList.toggle("bare",BARE.includes(VIEW));
   let [t,c]=TITLES[VIEW]||["منصة يارا",""];if(VIEW==="section"){t=SEC[ARG];c=SEC_EN[ARG]}
   $("#ptitle").textContent=t;$("#pcrumb").textContent=c;
-  $("#who").innerHTML=pr&&!BARE.includes(VIEW)&&!VIEW.startsWith("teacher")?`<span class="avatar">${esc(first(pr.name).slice(0,1))}</span><span class="nm">${esc(first(pr.name))}${pr.serial?` <span class="en small">#${esc(pr.serial)}</span>`:""}</span><button class="btn ghost small" id="sw" type="button">خروج</button>`:isT?`<span class="avatar">م</span><span class="nm">المعلمة</span><button class="btn ghost small" id="sw" type="button">خروج</button>`:"";
-  const sw=$("#sw");if(sw)sw.onclick=()=>{if(isT)setTeacher(false);S.current=null;save();go("welcome")};
+  $("#who").innerHTML=pr&&!BARE.includes(VIEW)&&!VIEW.startsWith("teacher")?`<span class="avatar">${esc(first(pr.name).slice(0,1))}</span><span class="nm"><b>أهلاً، ${esc(first(pr.name))}</b>طالبة${pr.serial?` · <span class="en">#${esc(pr.serial)}</span>`:""}</span><button class="btn ghost small" id="sw" type="button">خروج</button>`:isT?`<span class="avatar">م</span><span class="nm"><b>أهلاً، المعلمة</b>لوحة المتابعة</span><button class="btn ghost small" id="sw" type="button">خروج</button>`:"";
+  const out=()=>{if(isT)setTeacher(false);S.current=null;save();go("welcome")};const sw=$("#sw");if(sw)sw.onclick=out;
   const on=(v,a)=>{if(v==="__sections")return LEARN_VIEWS.includes(VIEW)?"on":"";return VIEW===v&&(a==null||ARG===a||(v==="teacher"&&(ARG||"approve")===a))?"on":""};
   let items=[],tabs=[];
   if(isT){
-    items=[["grp","لوحة المعلمة"],["check","الطالبات والرموز","teacher","approve"],["users","تقدم الطالبات","teacher","students"],["cls","الفصل","teacher","class"],["pen","الكتابات","teacher","writing"],["add","الإعدادات","teacher","add"]];
+    items=[["grp","لوحة المعلمة"],["check","الطالبات والرموز","teacher","approve"],["users","تقدم الطالبات","teacher","students"],["cls","الفصل","teacher","class"],["pen","الكتابات","teacher","writing"],["add","الإعدادات","teacher","add"],["out","خروج","__out"]];
     tabs=[["check","الرموز","teacher","approve"],["users","الطالبات","teacher","students"],["cls","الفصل","teacher","class"],["pen","الكتابات","teacher","writing"],["add","الإعدادات","teacher","add"]]}
-  else if(pr&&!BARE.includes(VIEW)){items=[["home","رحلتي","home"],["diag","الاختبار التشخيصي","diagHub"],["grp","الأقسام"],...ORDER.map(s=>[s,SEC[s],"section",s]),["grp","الاختبار"],["mock","اختبار تجريبي","mock"],["report","تقريري لمعلمتي","report"]];
-    tabs=[["home","رحلتي","home"],["diag","التشخيص","diagHub"],["GR","الأقسام","__sections"],["mock","تجريبي","mock"],["report","تقريري","report"]]}
+  else if(pr&&!BARE.includes(VIEW)){items=[["home","رحلتي","home"],["diag","الاختبار التشخيصي","diagHub"],["redo","أخطائي","mistakes"],["grp","الأقسام"],...ORDER.map(s=>[s,SEC[s],"section",s]),["grp","الاختبار"],["mock","اختبار تجريبي","mock"],["report","تقريري لمعلمتي","report"],["out","خروج","__out"]];
+    tabs=[["home","رحلتي","home"],["diag","التشخيص","diagHub"],["GR","الأقسام","__sections"],["redo","أخطائي","mistakes"],["mock","تجريبي","mock"],["report","تقريري","report"]]}
   $("#nav").innerHTML=items.map(i=>i[0]==="grp"?`<div class="grp">${i[1]}</div>`:`<button type="button" class="${on(i[2],i[3])}" data-nv="${i[2]}" data-na="${i[3]||""}">${icon(i[0])}<span>${i[1]}</span>${i[2]==="section"&&!diagDone(i[3])?icon("lock","lk"):""}</button>`).join("");
   $("#tabbar").innerHTML=tabs.map(i=>`<button type="button" class="${on(i[2],i[3])}" data-nv="${i[2]}" data-na="${i[3]||""}">${icon(i[0])}<span>${i[1]}</span></button>`).join("");
-  document.querySelectorAll("#nav [data-nv],#tabbar [data-nv]").forEach(b=>b.onclick=()=>{const v=b.dataset.nv,a=b.dataset.na||null;if(v==="__sections")return sectionsSheet();if(v==="section"&&!diagDone(a))return go("diagHub");go(v,a)});
-  $("#quote").innerHTML=araSVG(isT?"cheer":"hello")+`<span>${isT?"كل طالبة تتقدم بخطوتها، وأنتِ تصنعين الفرق.":"خطوة صغيرة كل يوم تصنع فرقاً كبيراً."}</span>`;
+  document.querySelectorAll("#nav [data-nv],#tabbar [data-nv]").forEach(b=>b.onclick=()=>{const v=b.dataset.nv,a=b.dataset.na||null;if(v==="__out")return out();if(v==="__sections")return sectionsSheet();if(v==="section"&&!diagDone(a))return go("diagHub");go(v,a)});
+  $("#quote").innerHTML=araSVG(isT?"cheer":"hello")+(isT?`<b>كل طالبة تتقدم بخطوتها</b><span>وأنتِ تصنعين الفرق.</span>`:`<b>استعدّي. تدرّبي. تفوّقي.</b><span>خطوة صغيرة كل يوم تصنع فرقاً كبيراً.</span>`);
   app.classList.toggle("wide",["home","teacher","teacherStudent","mockResult","section"].includes(VIEW)||BARE.includes(VIEW));
 }
 function sectionsSheet(){modal(`<h3>الأقسام</h3><div class="skills">${ORDER.map(s=>`<button class="skill" type="button" data-sec="${s}"><span class="sw" style="width:12px;height:12px;border-radius:4px;background:${SECC[s]}"></span><span class="nm"><b>${SEC[s]}</b> <span class="muted small en">${SEC_EN[s]}</span></span>${diagDone(s)?`<span class="pc">${secPct(s)==null?"–":pct(secPct(s))+"%"}</span>`:icon("lock","lk")}</button>`).join("")}</div><button class="btn ghost" type="button" id="cx">إغلاق</button>`,(m,close)=>{m.querySelector("#cx").onclick=close;m.querySelectorAll("[data-sec]").forEach(b=>b.onclick=()=>{close();const s=b.dataset.sec;diagDone(s)?go("section",s):go("diagHub")})})}
@@ -477,10 +519,10 @@ function signOut(msg){S.current=null;save();if(msg)toast(msg);go("welcome")}
 const LOGO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>';
 function gateArt(title,text,mood="hello"){
   return `<div class="gate-art"><svg class="scene" viewBox="0 0 400 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-   <circle cx="330" cy="70" r="120" fill="#E8578A" opacity=".55"/><circle cx="40" cy="560" r="170" fill="#E8578A" opacity=".45"/>
+   <circle cx="330" cy="70" r="120" fill="#6E95FF" opacity=".45"/><circle cx="40" cy="560" r="170" fill="#6E95FF" opacity=".35"/>
    <circle cx="70" cy="120" r="46" fill="none" stroke="var(--sun)" stroke-width="16"/>
    <g transform="translate(14 470)"><rect x="0" y="66" width="230" height="34" rx="8" fill="#0E8F8F"/><rect x="0" y="66" width="22" height="34" rx="6" fill="#0A6E6E"/>
-    <rect x="18" y="32" width="196" height="34" rx="8" fill="#FFF4F8"/><rect x="18" y="32" width="22" height="34" rx="6" fill="#EFD7E2"/><text x="120" y="55" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="16" fill="#A81E52">English</text>
+    <rect x="18" y="32" width="196" height="34" rx="8" fill="#FFFFFF"/><rect x="18" y="32" width="22" height="34" rx="6" fill="#DCE4FF"/><text x="120" y="55" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="16" fill="#1F4FD8">English</text>
     <rect x="8" y="0" width="210" height="32" rx="8" fill="var(--sun)"/><rect x="8" y="0" width="22" height="32" rx="6" fill="#E59A0B"/><text x="124" y="22" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="15" fill="#2A1631">Grade 8 · Units 1–8</text></g></svg>
    <div class="brandline"><span class="mk">${LOGO}</span>منصة يارا</div>
    <div style="display:flex;flex-direction:column;gap:12px"><h1>${title}</h1><p>${text}</p>
@@ -501,11 +543,11 @@ async function login(s,pin,btn){
 /* ============ welcome = number + code (students), number 100 (teacher) ============ */
 VIEWS.welcome=()=>{
   const mine=Object.values(S.accounts).filter(a=>a.serial&&a.pin).sort((a,b)=>a.serial-b.serial);
-  app.innerHTML=`<div class="gate">${gateArt("استعدّي للاختبار المركزي بخطة تناسبكِ","يارا ترافقكِ: اختبار تشخيصي يرسم خريطة مهاراتكِ، ثم شرح وتدريب واختبارات إتقان حتى تصلي لأعلى درجة.")}
+  app.innerHTML=`<div class="gate">${gateArt("استعدّي للاختبار النهائي بخطة تناسبكِ","يارا ترافقكِ: اختبار تشخيصي يرسم خريطة مهاراتكِ، ثم شرح وتدريب واختبارات إتقان حتى تصلي لأعلى درجة.")}
   <div class="gate-form"><form class="box" id="lf" novalidate>
    ${mine.length?`<div style="display:flex;flex-direction:column;gap:8px"><h2>أهلاً من جديد</h2><div class="quick">${mine.map(a=>`<button type="button" data-q="${a.serial}"><span class="avatar" style="width:30px;height:30px;font-size:14px">${esc(first(a.name).slice(0,1)||"؟")}</span><span>${esc(first(a.name))} <b>#${a.serial}</b></span><span class="chip st-ms">ادخلي</span></button>`).join("")}</div><p class="small muted">أو ادخلي بحساب آخر:</p></div>`:`<h2>ادخلي برقمكِ ورمزكِ</h2><p class="muted">الرقم والرمز تعطيكِ إياهما معلمتكِ. تكتبينهما مرة واحدة فقط على هذا الجهاز.</p>`}
    <div class="grid" style="grid-template-columns:1fr 1fr">
-    <label for="sn">رقمكِ<input id="sn" class="serial" inputmode="numeric" maxlength="3" autocomplete="off" placeholder="300"></label>
+    <label for="sn">رقمكِ<input id="sn" class="serial" inputmode="numeric" maxlength="3" autocomplete="off" placeholder="200"></label>
     <label for="pc">الرمز<input id="pc" class="serial" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="••••"></label></div>
    <span class="err" id="snerr" role="alert"></span>
    <button class="btn block" type="submit" id="lgo">دخول</button>
@@ -526,13 +568,13 @@ VIEWS.welcome=()=>{
 
 /* ============ home ============ */
 function ring(p,locked){const r=30,c=2*Math.PI*r,v=p??0;return `<svg class="ring" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="${r}" fill="none" stroke="var(--sunk)" stroke-width="7"/>${v>0&&!locked?"":"<!--"}<circle cx="36" cy="36" r="${r}" fill="none" stroke="var(--accent)" stroke-width="7" stroke-linecap="round" stroke-dasharray="${c*v/100} ${c}" transform="rotate(-90 36 36)"/>${v>0&&!locked?"":"-->"}${locked?'<path d="M29 35v-4a7 7 0 0 1 14 0v4M27 35h18v11H27z" fill="none" stroke="var(--muted)" stroke-width="2.5" stroke-linejoin="round"/>':`<text x="36" y="43" text-anchor="middle">${pct(v)}</text>`}</svg>`}
-function bigRing(v,max){const r=62,C=2*Math.PI*r,f=Math.max(0,Math.min(1,v/max));return `<svg class="ring-big" viewBox="0 0 150 150" role="img" aria-label="الدرجة المتوقعة ${v} من ${max}"><circle cx="75" cy="75" r="${r}" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="14"/><circle cx="75" cy="75" r="${r}" fill="none" stroke="var(--sun)" stroke-width="14" stroke-linecap="round" stroke-dasharray="${C*f} ${C}" transform="rotate(-90 75 75)"/><text x="75" y="80" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="38" fill="#fff">${v}</text><text x="75" y="104" text-anchor="middle" font-family="Readex Pro,sans-serif" font-size="13" fill="#FFE7F0">من 40 متوقعة</text></svg>`}
+function bigRing(v,max){const r=62,C=2*Math.PI*r,f=Math.max(0,Math.min(1,v/max));return `<svg class="ring-big" viewBox="0 0 150 150" role="img" aria-label="الدرجة المتوقعة ${v} من ${max}"><circle cx="75" cy="75" r="${r}" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="14"/><circle cx="75" cy="75" r="${r}" fill="none" stroke="var(--sun)" stroke-width="14" stroke-linecap="round" stroke-dasharray="${C*f} ${C}" transform="rotate(-90 75 75)"/><text x="75" y="80" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="38" fill="#fff">${v}</text><text x="75" y="104" text-anchor="middle" font-family="Readex Pro,sans-serif" font-size="13" fill="#DCE4FF">من 40 متوقعة</text></svg>`}
 const SECC={GR:"var(--c-gr)",VO:"var(--c-vo)",OR:"var(--c-or)",RC:"var(--c-rc)",CO:"var(--c-co)"};
 const STC={ms:"var(--good)",dv:"var(--warn)",nm:"var(--bad)",ns:"var(--gray)"};
-function donut(segs,center,sub){const tot=segs.reduce((a,x)=>a+x.v,0)||1,r=60,C=2*Math.PI*r;let off=0;
+function donut(segs,center,sub,suf=""){const tot=segs.reduce((a,x)=>a+x.v,0)||1,r=60,C=2*Math.PI*r;let off=0;
   const arcs=segs.filter(x=>x.v>0).map(x=>{const len=C*x.v/tot;const el=`<circle cx="85" cy="85" r="${r}" fill="none" stroke="${x.c}" stroke-width="22" stroke-dasharray="${Math.max(0,len-2)} ${C-len+2}" stroke-dashoffset="${-off}" transform="rotate(-90 85 85)"/>`;off+=len;return el}).join("");
   return `<div class="donut"><svg viewBox="0 0 170 170" role="img" aria-label="${esc(sub)}"><circle cx="85" cy="85" r="${r}" fill="none" stroke="var(--sunk)" stroke-width="22"/>${arcs}<text x="85" y="88" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="28" fill="var(--ink)">${esc(center)}</text><text x="85" y="108" text-anchor="middle" font-size="12" font-weight="600" fill="var(--muted)">${esc(sub)}</text></svg>
-  <div class="legend">${segs.map(x=>`<div><span class="dot" style="background:${x.c}"></span><span>${esc(x.l)}</span><b>${x.v}</b></div>`).join("")}</div></div>`}
+  <div class="legend">${segs.map(x=>`<div><span class="dot" style="background:${x.c}"></span><span>${esc(x.l)}</span><b>${x.v}${suf}</b></div>`).join("")}</div></div>`}
 function vbars(items,max=100,suffix="%"){const W=320,H=220,L=34,B=40,T=18,bw=Math.min(40,(W-L-10)/items.length*.55);const step=(W-L-10)/items.length;const y=v=>T+(H-T-B)*(1-v/max);
   return `<div class="vbar"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="أعمدة">${[0,50,100].map(v=>`<line x1="${L}" x2="${W-6}" y1="${y(v*max/100)}" y2="${y(v*max/100)}" stroke="var(--line)"/><text x="${L-6}" y="${y(v*max/100)+4}" text-anchor="end" font-family="Nunito,sans-serif" font-size="11" fill="var(--muted)">${Math.round(v*max/100)}${suffix}</text>`).join("")}
   ${items.map((it,i)=>{const x=L+step*i+(step-bw)/2,v=it.v??0;return `<rect x="${x}" y="${y(v)}" width="${bw}" height="${Math.max(0,H-B-y(v))}" rx="8" fill="${it.c}"/><text x="${x+bw/2}" y="${y(v)-6}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="var(--ink)">${it.v==null?"–":Math.round(v)+suffix}</text><text x="${x+bw/2}" y="${H-B+18}" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--muted)">${esc(it.l)}</text>`}).join("")}</svg></div>`}
@@ -542,35 +584,50 @@ VIEWS.home=()=>{
   const all=ORDER.flatMap(skillsOf);const cnt={ms:0,dv:0,nm:0,ns:0};all.forEach(k=>cnt[stOf(k)]++);
   const nm=esc(first(pr.name));
   const msg=!anyDiag?"نبدأ باختبار تشخيصي قصير يرسم خطتكِ. لا يُحسب في درجاتكِ، ويمكنكِ التوقف والعودة متى شئتِ."
-    :allDiag?(pr.streak.count>1?`سلسلتكِ ${pr.streak.count} أيام متتالية. استمري، أنتِ تقتربين من هدفكِ!`:"خطتكِ جاهزة. ابدئي بمهمة اليوم، فهي مختارة لكِ من خريطة مهاراتكِ.")
+    :allDiag?"جاهزة لخطوة اليوم؟ أكملي مهمتكِ وتابعي تقدمكِ نحو أعلى درجة."
     :`أكملتِ ${nDone} من 5 أجزاء. أكملي البقية لتكتمل خطتكِ.`;
   const t=anyDiag?todayTask():null;
-  app.innerHTML=`<section class="hero pop"><div class="hero-l"><h1>أهلاً يا ${nm}!</h1><p>${msg}</p>
-    ${!allDiag?`<div class="meter" role="img" aria-label="${nDone} من 5"><i style="width:${nDone/5*100}%"></i></div><div class="row"><button class="btn" id="dg" type="button">${anyDiag?"أكملي الاختبار التشخيصي":"ابدئي الاختبار التشخيصي"}</button></div>`
-    :`<div class="row"><button class="btn" id="go1" type="button">ابدئي مهمة اليوم</button><button class="btn ghost" id="mk2" type="button">${pr.run.mock?"أكملي الاختبار التجريبي":"اختبار تجريبي"}</button></div>`}</div>
-   <div class="hero-r">${anyDiag?bigRing(estimate(),40):`<svg class="ara-big" viewBox="0 0 120 136" aria-hidden="true">${araSVG("hello").replace(/^<svg[^>]*>|<\/svg>$/g,"")}</svg>`}</div></section>
-  ${anyDiag?`<div class="dash">
-   <div class="card s5"><div class="row"><h3 class="ttl" style="flex:1">مهمة اليوم</h3>${t&&t.items.length?`<span class="chip st-ns en">${t.done.length} / ${t.items.length}</span>`:""}</div>
-    ${t&&t.items.length?`<div class="skills">${t.items.map(i=>`<button class="skill" type="button" data-k="${i.k}" data-t="${i.type}"><span class="dot d-${t.done.includes(i.k)?"ms":stOf(i.k)}"></span><span class="nm">${esc(D.skills[i.k].ar)} <span class="muted small">· ${SEC[secOf(i.k)]}${i.type==="rev"?" · مراجعة":""}</span></span><span class="chip ${t.done.includes(i.k)?"st-ms":"st-ns"}">${t.done.includes(i.k)?"تمت ✓":"ابدئي"}</span></button>`).join("")}</div>`:`<p class="muted">تظهر مهمة اليوم بعد أن تُكملي التشخيص في القواعد أو المفردات أو الإملاء.</p>`}</div>
-   <div class="s7"><div class="tiles" style="height:100%">
-    ${tile("t-green","check","مهارات متقنة",`${cnt.ms} <small>/ ${all.length}</small>`,`${Math.round(cnt.ms/all.length*100)}% من المهارات`)}
-    ${tile("t-orange","star","قيد التطور",`${cnt.dv}`,"قريبة من الإتقان")}
-    ${tile("t-berry","alert","تحتاج تدريباً",`${cnt.nm}`,"خطتكِ تبدأ بها")}
-    ${tile("t-teal","flame","سلسلة الأيام",`${pr.streak.count||0}`,"أيام متتالية من مهمة اليوم")}</div></div></div>`:""}
-  <div class="row"><h2 style="flex:1">أقسام الاختبار</h2><span class="muted small">40 درجة · ساعتان</span></div>
-  <div class="secs">${ORDER.map(s=>{const d=diagDone(s),v=secAll(s);return `<button class="sec" type="button" data-s="${s}" style="--sc:${SECC[s]}"><span class="hd"><span class="ic">${icon(s)}</span><span><span class="nm">${SEC[s]}</span><br><span class="small muted en">${SEC_EN[s]}</span></span><span class="mk">${MARKS[s]} درجات</span></span>
-    <span class="bar"><i style="width:${d?pct(v):0}%"></i></span><span class="ft">${d?`<b>${pct(v)}%</b><span class="chip st-${status(v)}">${ST_AR[status(v)]}</span>`:`${icon("lock")}<span>بعد التشخيص</span>`}</span></button>`}).join("")}</div>
-  ${anyDiag?`<div class="dash">
-   <div class="card s4"><h3 class="ttl">ملخص المهارات</h3>${donut([{v:cnt.ms,c:STC.ms,l:"متقنة"},{v:cnt.dv,c:STC.dv,l:"قيد التطور"},{v:cnt.nm,c:STC.nm,l:"غير متقنة"},{v:cnt.ns,c:STC.ns,l:"لم تُقس بعد"}],all.length,"مهارة")}</div>
-   <div class="card s4"><h3 class="ttl">الإتقان حسب القسم</h3>${vbars(ORDER.map(s=>({l:SEC[s],v:diagDone(s)?secAll(s):null,c:SECC[s]})))}</div>
-   <div class="card s4"><h3 class="ttl">الاختبارات التجريبية</h3>${pr.mocks.length?mockChart(pr.mocks):`<p class="muted">لم تحلّي اختباراً تجريبياً بعد. جرّبيه بعد أن تتدربي قليلاً، فهو بصيغة الاختبار المركزي.</p>`}${pr.badges.length?`<div class="row">${pr.badges.map(b=>`<span class="badge">${icon("star")} الوحدة ${b.slice(4)}</span>`).join("")}</div>`:""}<div class="row" style="margin-top:auto"><button class="btn soft small" id="mk" type="button">${icon("mock")} ${pr.run.mock?"أكملي الاختبار":"ابدئي اختباراً تجريبياً"}</button><button class="btn ghost small" id="rp" type="button">${icon("report")} تقريري</button></div></div>
-  </div>`:""}`;
+  const taskItem=(i,n)=>{const done=t.done.includes(i.k),s=D.skills[i.k];const [lb,c]=done?["تمت ✓","c-g"]:i.type==="rev"?["راجعي","c-p"]:stOf(i.k)==="dv"?["تدرّبي","c-o"]:["تعلّمي","c-g"];
+    return `<button class="item" type="button" data-k="${i.k}" data-t="${i.type}"><span class="d">${n}</span><span class="tx"><b>${esc(s.ar)}</b><span>${SEC[secOf(i.k)]}${s.unit?` · الوحدة ${s.unit}`:""}${i.type==="rev"?" · مراجعة":""}</span></span><span class="chip ${c}">${lb}</span></button>`};
+  const MON=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+  const revs=Object.entries(pr.rev||{}).filter(([k])=>D.skills[k]&&stOf(k)==="ms").sort((a,b)=>a[1].localeCompare(b[1])).slice(0,3);
+  const diagTxt=!anyDiag?"ابدئي برسم خريطة مهاراتكِ: 5 أجزاء قصيرة.":allDiag?"اكتملت خريطة مهاراتكِ: 5 من 5 أجزاء.":`أكملي خريطة مهاراتكِ: ${nDone} من 5 أجزاء.`;
+  const diagBtn=!anyDiag?"ابدئي التشخيص":allDiag?"اعرضي التشخيص":"أكملي التشخيص";
+  const act=(c,ic,h,p,b,id)=>`<div class="act ${c}"><span class="ic">${icon(ic)}</span><h3>${h}</h3><p>${p}</p><button class="btn" type="button" id="${id}">${b}</button></div>`;
+  app.innerHTML=`<div class="hgrid"><div class="hcol">
+   <section class="hero pop"><div class="hero-l"><h1>${anyDiag?`أهلاً بعودتكِ يا ${nm}!`:`أهلاً يا ${nm}!`} 👋</h1><p>${msg}</p>
+    ${!allDiag?`<div class="meter" role="img" aria-label="${nDone} من 5"><i style="width:${nDone/5*100}%"></i></div><div class="row"><button class="btn" id="dg" type="button">${anyDiag?"أكملي الاختبار التشخيصي":"ابدئي الاختبار التشخيصي"} ←</button></div>`
+    :`<div class="row"><button class="btn" id="go1" type="button">ابدئي مهمة اليوم ←</button></div>`}</div>
+    ${anyDiag?`<div class="float f1">الدرجة المتوقعة<b>${estimate()} / 40</b></div><div class="float f2">سلسلة الأيام 🔥<b>${pr.streak.count||0}</b></div>`:""}
+    ${araSVG(anyDiag?"cheer":"hello")}</section>
+   <div class="actions">
+    ${act("a1","diag","الاختبار التشخيصي",diagTxt,diagBtn,"aDg")}
+    ${act("a2","GR","التدريب","شرح وتدريب على المهارات التي تحتاجينها.","تدرّبي الآن","aTr")}
+    ${act("a3","mock","اختبار تجريبي","بصيغة الاختبار النهائي، من 40 درجة.",pr.run.mock?"أكملي الاختبار":"ابدئي الاختبار","aMk")}
+    ${act("a4","report","تقريري","ملخص ما تراه معلمتكِ عن تقدمكِ.","اعرضي التقرير","aRp")}</div>
+   <div class="card"><h3 class="ttl">ملخص أدائي</h3><div class="tiles">
+    ${tile("t-berry","check","مهارات متقنة",`${cnt.ms} <small>/ ${all.length}</small>`)}
+    ${tile("t-green","star","الدرجة المتوقعة من 40",`${anyDiag?estimate():"–"}`)}
+    ${tile("t-purple","mock","اختبارات تجريبية",`${pr.mocks.length}`)}
+    ${tile("t-orange","alert","مهارات تحتاج دعماً",`${cnt.nm}`)}</div></div>
+   <div class="two">
+    <div class="card"><h3 class="ttl">تطور درجتي في الاختبارات التجريبية</h3>${pr.mocks.length?mockChart(pr.mocks):`<p class="muted">لم تحلّي اختباراً تجريبياً بعد. جرّبيه بعد أن تتدربي قليلاً، فهو بصيغة الاختبار النهائي.</p>`}</div>
+    <div class="card"><h3 class="ttl">أدائي في الأقسام</h3>${anyDiag?donut(ORDER.map(s=>({v:diagDone(s)?pct(secAll(s)):0,c:SECC[s],l:SEC[s]})),pct(ORDER.reduce((a,s)=>a+(diagDone(s)?secAll(s):0),0)/5)+"%","متوسط الإتقان","%"):`<p class="muted">تظهر نسبة إتقانكِ في كل قسم بعد الاختبار التشخيصي.</p>`}</div>
+   </div></div>
+  <div class="hcol">
+   <div class="card prof"><h3 class="ttl" style="align-self:stretch">بطاقتي</h3><span class="avatar">${esc(first(pr.name).slice(0,1))}</span><b>${esc(pr.name)}</b><span class="muted small">${pr.serial?`الرقم <span class="en">${esc(pr.serial)}</span>`:""}${pr.cls?` · ${esc(pr.cls)}`:""}</span>
+    <div class="small" style="align-self:stretch;margin-top:8px;display:flex;justify-content:space-between"><span>اكتمال التشخيص</span><b class="en">${nDone*20}%</b></div><div class="bar"><i style="width:${nDone*20}%"></i></div>
+    ${pr.badges.length?`<div class="row" style="justify-content:center;margin-top:6px">${pr.badges.map(b=>`<span class="badge">${icon("star")} الوحدة ${b.slice(4)}</span>`).join("")}</div>`:""}</div>
+   <div class="card"><h3 class="ttl hd3">مهمة اليوم${t&&t.items.length?`<button class="link lnk small" type="button" id="all">عرض الكل</button>`:""}</h3>
+    ${t&&t.items.length?`<div class="list">${t.items.slice(0,3).map((i,n)=>taskItem(i,n+1)).join("")}</div>`:`<p class="muted small">${anyDiag?"أحسنتِ! لا توجد مهام جديدة اليوم.":"تظهر مهمة اليوم بعد أن تُكملي التشخيص في القواعد أو المفردات أو الإملاء."}</p>`}</div>
+   <div class="card"><h3 class="ttl">مراجعات قادمة</h3>
+    ${revs.length?`<div class="list">${revs.map(([k,d])=>{const due=d<=today(),dt=new Date(d+"T12:00:00");return `<button class="item" type="button" ${due?`data-k="${k}" data-t="rev"`:"disabled"}><span class="d">${dt.getDate()}<br><small>${MON[dt.getMonth()]}</small></span><span class="tx"><b>${esc(D.skills[k].ar)}</b><span>${SEC[secOf(k)]} · مراجعة سريعة</span></span><span class="chip ${due?"c-o":"c-p"}">${due?"اليوم":"قريباً"}</span></button>`}).join("")}</div>`:`<p class="muted small">تظهر هنا مواعيد مراجعة المهارات التي تتقنينها.</p>`}</div>
+  </div></div>`;
   $("#dg")&&($("#dg").onclick=()=>go("diagHub"));
   $("#go1")&&($("#go1").onclick=()=>{const i=t&&t.items.find(x=>!t.done.includes(x.k));if(!i)return toast("أنهيتِ مهمة اليوم! أحسنتِ.");i.type==="rev"?startReview(i.k):startSkill(i.k)});
-  $("#mk2")&&($("#mk2").onclick=()=>go("mock"));
-  app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>diagDone(b.dataset.s)?go("section",b.dataset.s):go("diagHub"));
-  app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>b.dataset.t==="rev"?startReview(b.dataset.k):startSkill(b.dataset.k));
-  $("#mk")&&($("#mk").onclick=()=>go("mock"));$("#rp")&&($("#rp").onclick=()=>go("report"));
+  $("#aDg").onclick=()=>go("diagHub");$("#aTr").onclick=()=>anyDiag?sectionsSheet():go("diagHub");$("#aMk").onclick=()=>go("mock");$("#aRp").onclick=()=>go("report");
+  const wire=root=>root.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>b.dataset.t==="rev"?startReview(b.dataset.k):startSkill(b.dataset.k));wire(app);
+  $("#all")&&($("#all").onclick=()=>modal(`<h3>مهمة اليوم</h3><div class="list">${t.items.map((i,n)=>taskItem(i,n+1)).join("")}</div><button class="btn ghost" type="button" id="cx">إغلاق</button>`,(m,close)=>{m.querySelector("#cx").onclick=close;m.querySelectorAll("[data-k]").forEach(b=>b.addEventListener("click",close));wire(m)}));
 };
 
 /* ============ diagnostic ============ */
@@ -587,7 +644,7 @@ VIEWS.diagHub=()=>{
 function diagSkills(key){return key.startsWith("GR")?skillsOf("GR").filter(k=>D.skills[k].unit===+key.slice(2)):skillsOf(key).filter(k=>QBY[k]?.d?.length)}
 VIEWS.diagRun=key=>{
   const pr=P();const rk="diag-"+key;
-  let st=pr.run[rk];
+  let st=pr.run[rk];const hist=[];
   if(!st){st=pr.run[rk]={skills:diagSkills(key),i:0,cur:null,total:0};save()}
   const nextQ=()=>{
     if(st.i>=st.skills.length){finish();return}
@@ -600,7 +657,7 @@ VIEWS.diagRun=key=>{
     const q=QID[c.pool[n]];
     const totalEst=st.skills.length*2;
     showMCQ(q,{mode:"test",title:`${key.startsWith("GR")?"القواعد · الوحدة "+key.slice(2):SEC[key]} · التشخيص`,progress:Math.min(st.total/Math.max(totalEst,1),1),progressText:`المهارة ${st.i+1} من ${st.skills.length}`,
-      onAnswer:(ok)=>{c.res.push(ok);st.total++;pr.seen[q.id]=(pr.seen[q.id]||0)+1;save();nextQ()},onSkip:()=>{c.pool.splice(n,1);save();nextQ()},onExit:()=>go("diagHub")});
+      hist,onChecked:(ok)=>{c.res.push(ok);st.total++;pr.seen[q.id]=(pr.seen[q.id]||0)+1;save()},onAnswer:()=>nextQ(),onSkip:()=>{c.pool.splice(n,1);save();nextQ()},onExit:()=>go("diagHub")});
   };
   const finish=()=>{pr.diag[key]=today();delete pr.run[rk];pr.task=null;save();go("diagResult",key.startsWith("GR")?"GR":key)};
   nextQ();
@@ -610,43 +667,53 @@ VIEWS.diagResult=sec=>{
   app.innerHTML=`<div class="card pop">${ara(`أحسنتِ! ${ms?`عندكِ <b>${ms}</b> ${ms===1?"مهارة متقنة":"مهارات متقنة"}. `:""}${weak?`خطتكِ ستركز على <b>${weak}</b> ${weak===1?"مهارة":"مهارات"}.`:"كل مهاراتكِ هنا متقنة!"}`,"party")}</div>
   <div class="card"><h2>خريطة مهاراتكِ · ${SEC[sec]}</h2>${skillList(sec,false)}</div>
   ${ORDER.every(diagDone)?`<div class="card"><div class="row"><h3 style="flex:1">درجتكِ المتوقعة الآن</h3><div class="score"><b>${estimate()}</b><span>/ 40</span></div></div><p class="muted small">ترتفع مع التدريب. درجة التعبير تقدير آلي مبدئي.</p></div>`:""}
-  <div class="row"><button class="btn" id="nx" type="button">${ORDER.every(diagDone)?"إلى رحلتي":"الجزء التالي"}</button><button class="btn ghost" id="hm" type="button">رحلتي</button></div>`;
-  wireSkillList();$("#nx").onclick=()=>go(ORDER.every(diagDone)?"home":"diagHub");$("#hm").onclick=()=>go("home");
+  <div class="row"><button class="btn" id="nx" type="button">${ORDER.every(diagDone)?"إلى رحلتي":"الجزء التالي"}</button>${mistakesBtn(sec)}<button class="btn ghost" id="hm" type="button">رحلتي</button></div>`;
+  wireSkillList();wireMistakesBtn();$("#nx").onclick=()=>go(ORDER.every(diagDone)?"home":"diagHub");$("#hm").onclick=()=>go("home");
 };
 function skillList(sec,clickable=true){
   const ks=skillsOf(sec);const byU={};ks.forEach(k=>(byU[D.skills[k].unit||0]??=[]).push(k));
   return Object.keys(byU).sort((a,b)=>(+a||9)-(+b||9)).map(u=>`<div style="display:flex;flex-direction:column;gap:8px"><p class="muted small"><b>${+u?"الوحدة "+u:"مهارات عامة"}</b></p><div class="skills">${byU[u].map(k=>{const s=stOf(k);return `<button class="skill" type="button" ${clickable?`data-sk="${k}"`:"disabled"}><span class="dot d-${s}"></span><span class="nm">${esc(D.skills[k].ar)}${P().PR[k]?.support?' <span class="chip st-nm">تحتاج دعم المعلمة</span>':""}</span><span class="chip st-${s}">${ST_AR[s]}</span><span class="pc">${mOf(k)==null?"–":mOf(k)+"%"}</span></button>`}).join("")}</div></div>`).join("")}
 function wireSkillList(){app.querySelectorAll("[data-sk]").forEach(b=>b.onclick=()=>startSkill(b.dataset.sk))}
 
-/* MCQ screen */
+/* MCQ screen: one question, right/wrong shown after each answer, «السابق» shows the questions already answered in this session */
+function noteAnswer(q,ok){const pr=P();pr.wrong??={};if(ok)delete pr.wrong[q.id];else pr.wrong[q.id]=today()}
 function showMCQ(q,o){
+  const hist=o.hist||[];let pos=hist.length;
   const order=shuffle([0,1,2,3].filter(i=>q.o[i]!=null&&q.o[i]!==""));
-  let hints=0,picked=null;const L=D.lessons[q.s]||{};
-  app.innerHTML=`<div class="row"><button class="btn ghost small" id="ex" type="button">خروج</button><span class="muted small" style="flex:1">${esc(o.title||"")}</span><span class="muted small">${esc(o.progressText||"")}</span></div>
-  ${o.progress!=null?`<div class="progress"><i style="width:${o.progress*100}%"></i></div>`:""}
-  ${o.mode==="test"?ara("خذي وقتكِ. اختاري الإجابة ثم اضغطي «التالي».","think","sm"):""}
-  <div class="card pop"><div class="row" style="justify-content:space-between"><span class="muted small">${esc(D.skills[q.s]?.ar||"")}</span>${spk(q.stem)}</div>
-   <div class="qstem">${esc(q.stem)}</div>
-   <div class="opts">${order.map((i,n)=>`<button class="opt" type="button" data-i="${i}"><span class="k">${"ABCD"[n]}</span><span>${esc(q.o[i])}</span></button>`).join("")}</div>
-   <div id="hintbox"></div><div id="fb"></div>
-   <div class="row">${o.mode==="practice"?`<button class="btn ghost" id="hn" type="button">تلميح</button>`:""}<button class="btn" id="go" type="button" disabled>${o.mode==="practice"?"تحقّقي":"التالي"}</button>
-   <button class="btn ghost small" id="flag" type="button" style="margin-inline-start:auto">إبلاغ عن خطأ</button></div></div>`;
-  $("#ex").onclick=o.onExit;
-  const opts=[...app.querySelectorAll(".opt")];
-  opts.forEach(b=>b.onclick=()=>{if(b.disabled)return;opts.forEach(x=>x.classList.remove("sel"));b.classList.add("sel");picked=+b.dataset.i;$("#go").disabled=false});
-  if($("#hn"))$("#hn").onclick=()=>{hints++;const t=hints===1?(L.h||q.h2):q.h2;$("#hintbox").innerHTML=`<div class="hint"><b>تلميح ${hints}:</b> ${esc(t||"اقرئي الجملة كاملة مرة أخرى.")}</div>`;if(hints>=2)$("#hn").disabled=true};
-  $("#flag").onclick=()=>flagQ(q,o);
-  let checked=false;
-  $("#go").onclick=()=>{
-    if(picked==null)return;const ok=picked===q.a;
-    if(o.mode!=="practice"){o.onAnswer(ok,picked);return}
-    if(!checked){checked=true;opts.forEach(b=>{b.disabled=true;const i=+b.dataset.i;if(i===q.a)b.classList.add("ok");else if(i===picked)b.classList.add("no")});
-      $("#hn")&&($("#hn").disabled=true);
-      $("#fb").innerHTML=ok?`<div class="fb ok pop">${ara(praise(),"cheer","sm")}<p>${esc(q.e)}</p></div>`
-        :`<div class="fb no pop"><p><b>${esc(q.why[picked]||"هذا الخيار لا يناسب الجملة.")}</b></p><p>${esc(q.e)}</p><p class="muted small">الإجابة الصحيحة: ${en(q.o[q.a],false)}</p></div>`;
-      $("#go").textContent="التالي";o.onChecked&&o.onChecked(ok,hints);return}
-    o.onAnswer(ok,hints);
+  let hints=0,picked=null,checked=false,hintHtml="";const L=D.lessons[q.s]||{};const isP=o.mode==="practice";
+  const optsHtml=(Q,ord,pk,done)=>`<div class="opts">${ord.map((i,n)=>`<button class="opt ${done?(i===Q.a?"ok":i===pk?"no":""):(i===pk?"sel":"")}" type="button" data-i="${i}" ${done?"disabled":""}><span class="k">${"ABCD"[n]}</span><span>${esc(Q.o[i])}</span></button>`).join("")}</div>`;
+  const fbHtml=(Q,pk,ok)=>ok?`<div class="fb ok pop">${ara(praise(),"cheer","sm")}<p>${esc(Q.e)}</p></div>`
+    :`<div class="fb no pop"><p><b>إجابة غير صحيحة. ${esc(Q.why?.[pk]||"هذا الخيار لا يناسب الجملة.")}</b></p><p>${esc(Q.e)}</p><p class="muted small">الإجابة الصحيحة: ${en(Q.o[Q.a],false)}</p></div>`;
+  const head=()=>`<div class="row"><button class="btn ghost small" id="ex" type="button">خروج</button><span class="muted small" style="flex:1">${esc(o.title||"")}</span><span class="muted small">${esc(o.progressText||"")}</span></div>
+  ${o.progress!=null?`<div class="progress"><i style="width:${o.progress*100}%"></i></div>`:""}`;
+  const prevBtn=`<button class="btn ghost" id="pv" type="button" ${pos>0?"":"disabled"}>→ السابق</button>`;
+  const draw=()=>{
+    if(pos<hist.length){const h=hist[pos];
+      app.innerHTML=head()+`<div class="card pop"><div class="row" style="justify-content:space-between"><span class="chip st-ns">سؤال سابق · ${pos+1} من ${hist.length}</span>${spk(h.q.stem)}</div>
+       <div class="qstem">${esc(h.q.stem)}</div>${optsHtml(h.q,h.order,h.picked,true)}${fbHtml(h.q,h.picked,h.ok)}
+       <div class="row">${prevBtn}<button class="btn" id="nv" type="button">${pos+1<hist.length?"التالي ←":"عودي للسؤال الحالي ←"}</button></div></div>`;
+      $("#ex").onclick=o.onExit;$("#pv").onclick=()=>{if(pos>0){pos--;draw()}};$("#nv").onclick=()=>{pos++;draw()};return}
+    app.innerHTML=head()+`${!isP&&!checked?ara("خذي وقتكِ. اختاري الإجابة ثم اضغطي «التالي».","think","sm"):""}
+    <div class="card pop"><div class="row" style="justify-content:space-between"><span class="muted small">${esc(D.skills[q.s]?.ar||"")}</span>${spk(q.stem)}</div>
+     <div class="qstem">${esc(q.stem)}</div>${optsHtml(q,order,picked,checked)}
+     <div id="hintbox">${hintHtml}</div><div id="fb">${checked?fbHtml(q,picked,picked===q.a):""}</div>
+     <div class="row">${hist.length?prevBtn:""}${isP&&!checked?`<button class="btn ghost" id="hn" type="button" ${hints>=2?"disabled":""}>تلميح</button>`:""}<button class="btn" id="go" type="button" ${picked==null?"disabled":""}>${checked?(isP?"التالي":"السؤال التالي"):(isP?"تحقّقي":"التالي")}</button>
+     ${checked?"":`<button class="btn ghost small" id="flag" type="button" style="margin-inline-start:auto">إبلاغ عن خطأ</button>`}</div></div>`;
+    $("#ex").onclick=o.onExit;
+    if(checked&&o.extra)o.extra();
+    $("#pv")&&($("#pv").onclick=()=>{pos=hist.length-1;draw()});
+    const opts=[...app.querySelectorAll(".opt")];
+    opts.forEach(b=>b.onclick=()=>{if(checked)return;opts.forEach(x=>x.classList.remove("sel"));b.classList.add("sel");picked=+b.dataset.i;$("#go").disabled=false});
+    $("#hn")&&($("#hn").onclick=()=>{hints++;const t=hints===1?(L.h||q.h2):q.h2;hintHtml=`<div class="hint"><b>تلميح ${hints}:</b> ${esc(t||"اقرئي الجملة كاملة مرة أخرى.")}</div>`;$("#hintbox").innerHTML=hintHtml;if(hints>=2)$("#hn").disabled=true});
+    $("#flag")&&($("#flag").onclick=()=>flagQ(q,o));
+    $("#go").onclick=()=>{
+      if(picked==null)return;const ok=picked===q.a;
+      if(!checked){checked=true;noteAnswer(q,ok);hintHtml="";o.onChecked&&o.onChecked(ok,isP?hints:picked);save();draw();
+        $("#fb").scrollIntoView({behavior:"smooth",block:"nearest"});return}
+      hist.push({q,order,picked,ok});o.onAnswer(ok,isP?hints:picked);
+    };
   };
+  draw();
 }
 const PRAISE=["ممتاز!","أحسنتِ!","رائع، إجابة صحيحة!","تمام! أنتِ تتقدمين.","برافو!"];
 const praise=()=>PRAISE[Math.floor(Math.random()*PRAISE.length)];
@@ -801,25 +868,25 @@ VIEWS.practice=k=>{
   const pool=(QBY[k]?.p||[]).filter(q=>!pr.flags.includes(q.id));
   if(!pool.length){app.innerHTML=`<div class="card">${ara("لا توجد أسئلة تدريب متاحة لهذه المهارة الآن.","think")}<button class="btn" id="bk" type="button">رجوع</button></div>`;$("#bk").onclick=()=>go("section",secOf(k));return}
   let queue=shuffle(pool).sort((a,b)=>(pr.seen[a.id]||0)-(pr.seen[b.id]||0)).map(q=>q.id);
-  let sess={n:0,c:0,wrongRun:0,since:0};const sets=D.match.filter(m=>m.s===k);
+  let sess={n:0,c:0,wrongRun:0,since:0};const hist=[];const sets=D.match.filter(m=>m.s===k);
   const ready=()=>R.ans>=8&&R.last.slice(-8).filter(Boolean).length>=6;
   const next=()=>{
     if(secOf(k)==="VO"&&sess.since>=6&&sets.length){sess.since=0;return showMatch(shuffle(sets)[0],next)}
     if(!queue.length)queue=shuffle(pool).map(q=>q.id);
     const q=QID[queue.shift()];
-    showMCQ(q,{mode:"practice",title:`${D.skills[k].ar} · تدريب`,progressText:`صحيحة: ${sess.c} من ${sess.n}`,progress:Math.min(R.last.slice(-8).filter(Boolean).length/6,1),
+    showMCQ(q,{mode:"practice",title:`${D.skills[k].ar} · تدريب`,progressText:`صحيحة: ${sess.c} من ${sess.n}`,progress:Math.min(R.last.slice(-8).filter(Boolean).length/6,1),hist,
       onExit:()=>go("section",secOf(k)),onSkip:next,
       onChecked:(ok,h)=>{if(R.day!==today()){R.day=today();R.dayN=0}R.dayN++;if(R.dayN>=8)markTaskDone(k);sess.n++;if(ok)sess.c++;sess.since++;R.ans++;R.last.push(ok?1:0);R.last=R.last.slice(-12);pr.seen[q.id]=(pr.seen[q.id]||0)+1;
         if(!ok){queue.splice(Math.min(3,queue.length),0,q.id);sess.wrongRun++}else sess.wrongRun=0;
         const cur=mOf(k);const recent=R.last.slice(-8);const rp=recent.filter(Boolean).length/recent.length*100;
         if(stOf(k)!=="ms"&&R.ans>=4)setM(k,Math.min(cur==null?rp:Math.max(cur,Math.round((cur+rp)/2)),thr()-1));
-        save();
-        const fb=$("#fb");
-        if(sess.wrongRun>=3){fb.insertAdjacentHTML("beforeend",`<div class="fb info">${ara("خلّينا نرجع للشرح خطوة صغيرة.","think","sm")}<button class="btn soft small" id="rl" type="button">أعيدي الشرح</button></div>`);$("#rl").onclick=()=>go("lesson",k);sess.wrongRun=0}
+        save();sess.rl=sess.wrongRun>=3;if(sess.rl)sess.wrongRun=0;
+      },
+      extra:()=>{const fb=$("#fb");
+        if(sess.rl){fb.insertAdjacentHTML("beforeend",`<div class="fb info">${ara("خلّينا نرجع للشرح خطوة صغيرة.","think","sm")}<button class="btn soft small" id="rl" type="button">أعيدي الشرح</button></div>`);$("#rl").onclick=()=>go("lesson",k)}
         if(ready()&&stOf(k)!=="ms"){fb.insertAdjacentHTML("beforeend",`<div class="fb ok">${ara("أنتِ جاهزة لاختبار الإتقان!","party","sm")}<button class="btn teal" id="mm" type="button">ابدئي اختبار الإتقان</button></div>`);$("#mm").onclick=()=>go("mastery",k)}
       },
-      onAnswer:()=>next()});
-  };
+      onAnswer:()=>{sess.rl=false;next()}});  };
   next();
 };
 function showMatch(set,done){
@@ -834,21 +901,48 @@ function showMatch(set,done){
   $("#go").onclick=done;
 }
 VIEWS.mastery=k=>{
-  const pr=P();const R=pr.PR[k];const qs=shuffle((QBY[k]?.m||[]).filter(q=>!pr.flags.includes(q.id))).slice(0,4);let i=0,c=0;
+  const pr=P();const R=pr.PR[k];const qs=shuffle((QBY[k]?.m||[]).filter(q=>!pr.flags.includes(q.id))).slice(0,4);let i=0,c=0;const hist=[];
   if(!qs.length){setM(k,thr());go("section",secOf(k));return}
-  const next=()=>{if(i>=qs.length)return done();showMCQ(qs[i],{mode:"test",title:`اختبار الإتقان · ${D.skills[k].ar}`,progress:i/qs.length,progressText:`${i+1} / ${qs.length}`,onExit:()=>go("section",secOf(k)),
-    onSkip:()=>{qs.splice(i,1);next()},onAnswer:ok=>{if(ok)c++;pr.seen[qs[i].id]=(pr.seen[qs[i].id]||0)+1;i++;next()}})};
+  const next=()=>{if(i>=qs.length)return done();showMCQ(qs[i],{mode:"test",title:`اختبار الإتقان · ${D.skills[k].ar}`,progress:i/qs.length,progressText:`${i+1} / ${qs.length}`,hist,onExit:()=>go("section",secOf(k)),
+    onSkip:()=>{qs.splice(i,1);next()},onChecked:ok=>{if(ok)c++;pr.seen[qs[i].id]=(pr.seen[qs[i].id]||0)+1},onAnswer:()=>{i++;next()}})};
   const done=()=>{const pass=c>=(S.settings.pass||3);const p=c/qs.length*100;
     if(pass){setM(k,Math.max(p,thr()));pr.rev[k]=addDays(today(),7);R.fails=0;R.support=false;markTaskDone(k)}else{R.fails=(R.fails||0)+1;if(R.fails>=2)R.support=true;R.last=[];setM(k,Math.min(mOf(k)??p,thr()-1))}
     save();
     app.innerHTML=`<div class="card pop">${pass?ara(`أتقنتِ مهارة <b>${esc(D.skills[k].ar)}</b>! حصلتِ على <span class="en">${c} / ${qs.length}</span>.`,"party"):ara(`حصلتِ على <span class="en">${c} / ${qs.length}</span>. لا بأس، كل تدريب يقرّبكِ. ${R.support?"أخبرتُ معلمتكِ لتساعدكِ في هذه المهارة، وأنصحكِ بالعودة للشرح.":"لنتدرّب قليلاً ثم نحاول مرة أخرى."}`,"cheer")}
-    <div class="row"><button class="btn" id="a1" type="button">${pass?"المهارة التالية":R.support?"العودة للشرح":"عودي للتدريب"}</button><button class="btn ghost" id="a2" type="button">رحلتي</button></div></div>`;
+    <div class="row"><button class="btn" id="a1" type="button">${pass?"المهارة التالية":R.support?"العودة للشرح":"عودي للتدريب"}</button>${mistakesBtn(k)}<button class="btn ghost" id="a2" type="button">رحلتي</button></div></div>`;wireMistakesBtn();
     $("#a1").onclick=()=>{if(pass){const n=plan(secOf(k))[0];n?startSkill(n):go("section",secOf(k))}else go(R.support?"lesson":"practice",k)};$("#a2").onclick=()=>go("home")};
   next();
 };
-function startReview(k){const pr=P();const qs=shuffle((QBY[k]?.p||[]).filter(q=>!pr.flags.includes(q.id))).sort((a,b)=>(pr.seen[a.id]||0)-(pr.seen[b.id]||0)).slice(0,2);let i=0,c=0;
+function startReview(k){const pr=P();const qs=shuffle((QBY[k]?.p||[]).filter(q=>!pr.flags.includes(q.id))).sort((a,b)=>(pr.seen[a.id]||0)-(pr.seen[b.id]||0)).slice(0,2);let i=0,c=0;const hist=[];
   const next=()=>{if(i>=qs.length){if(c===qs.length){pr.rev[k]=addDays(today(),14);toast("ما زالت المهارة متقنة. أحسنتِ!")}else{delete pr.rev[k];setM(k,Math.min(mOf(k),thr()-10));pr.task=null;toast("سنعيد التدريب على هذه المهارة قليلاً.")}markTaskDone(k);save();return go("home")}
-    showMCQ(qs[i],{mode:"test",title:"مراجعة سريعة · "+D.skills[k].ar,progressText:`${i+1} / ${qs.length}`,onExit:()=>go("home"),onSkip:()=>{qs.splice(i,1);next()},onAnswer:ok=>{if(ok)c++;i++;next()}})};next()}
+    showMCQ(qs[i],{mode:"test",title:"مراجعة سريعة · "+D.skills[k].ar,progressText:`${i+1} / ${qs.length}`,hist,onExit:()=>go("home"),onSkip:()=>{qs.splice(i,1);next()},onChecked:ok=>{if(ok)c++},onAnswer:()=>{i++;next()}})};next()}
+
+/* ============ my mistakes: every question answered wrongly, until it is answered correctly ============ */
+function wrongIds(f){const pr=P();return Object.keys(pr.wrong||{}).filter(id=>QID[id]&&!pr.flags.includes(id)&&(!f||(f.length===2?secOf(QID[id].s)===f:QID[id].s===f)))}
+function runMistakes(f,back){
+  const ids=shuffle(wrongIds(f));if(!ids.length){toast("لا توجد أخطاء هنا. أحسنتِ!");return go("mistakes")}
+  const hist=[];let i=0,c=0;
+  const next=()=>{if(i>=ids.length)return done();const q=QID[ids[i]];
+    showMCQ(q,{mode:"practice",title:"أعيدي حل أخطائي",progress:i/ids.length,progressText:`${i+1} / ${ids.length}`,hist,
+      onExit:()=>go("mistakes"),onSkip:()=>{ids.splice(i,1);next()},onChecked:ok=>{if(ok)c++;P().seen[q.id]=(P().seen[q.id]||0)+1},onAnswer:()=>{i++;next()}})};
+  const done=()=>{const left=wrongIds(f).length;
+    app.innerHTML=`<div class="card pop">${ara(`صحّحتِ <b class="en">${c} / ${ids.length}</b> من أخطائكِ. ${left?`بقي <b>${left}</b> ${left===1?"سؤال":"أسئلة"} في «أخطائي»، جرّبيها مرة أخرى لاحقاً.`:"لا توجد أخطاء متبقية هنا. أحسنتِ!"}`,left?"cheer":"party")}
+     <div class="row">${left?`<button class="btn" id="ag" type="button">أعيدي حل أخطائي</button>`:""}<button class="btn ghost" id="mm" type="button">أخطائي</button><button class="btn ghost" id="hm" type="button">رحلتي</button></div></div>`;
+    $("#ag")&&($("#ag").onclick=()=>runMistakes(f));$("#mm").onclick=()=>go("mistakes");$("#hm").onclick=()=>go("home")};
+  next();
+}
+function mistakesBtn(f){return wrongIds(f).length?`<button class="btn soft" id="wr" type="button" data-wf="${f||""}">أعيدي حل أخطائي (${wrongIds(f).length})</button>`:""}
+function wireMistakesBtn(){const b=$("#wr");if(b)b.onclick=()=>runMistakes(b.dataset.wf||null)}
+VIEWS.mistakes=()=>{
+  const all=wrongIds();const bySk={};all.forEach(id=>{const k=QID[id].s;bySk[k]=(bySk[k]||0)+1});
+  app.innerHTML=`<div class="card pop">${ara(all.length?`عندكِ ${all.length===1?"سؤال واحد أخطأتِ فيه":`<b>${all.length}</b> أسئلة أخطأتِ فيها`}. حين تحلّين السؤال صحيحاً يخرج من القائمة.`:"لا توجد أسئلة أخطأتِ فيها. كل سؤال تخطئين فيه يظهر هنا لتعيدي حله.",all.length?"hello":"party","sm")}
+   ${all.length?`<button class="btn" id="wr" type="button">أعيدي حل أخطائي (${all.length})</button>`:""}</div>
+  ${["GR","VO","OR"].filter(s=>all.some(id=>secOf(QID[id].s)===s)).map(s=>`<div class="card"><div class="row"><h3 style="flex:1">${SEC[s]}</h3><button class="btn soft small" type="button" data-ms="${s}">أعيدي حل أخطاء ${SEC[s]} (${wrongIds(s).length})</button></div>
+   <div class="skills">${Object.keys(bySk).filter(k=>secOf(k)===s).sort((a,b)=>bySk[b]-bySk[a]).map(k=>`<button class="skill" type="button" data-mk="${k}"><span class="dot d-${stOf(k)}"></span><span class="nm">${esc(D.skills[k].ar)}${D.skills[k].unit?` <span class="muted small">· الوحدة ${D.skills[k].unit}</span>`:""}</span><span class="chip st-nm">${bySk[k]}</span></button>`).join("")}</div></div>`).join("")}`;
+  $("#wr")&&($("#wr").onclick=()=>runMistakes(null));
+  app.querySelectorAll("[data-ms]").forEach(b=>b.onclick=()=>runMistakes(b.dataset.ms));
+  app.querySelectorAll("[data-mk]").forEach(b=>b.onclick=()=>runMistakes(b.dataset.mk));
+};
 
 /* ============ mock exam ============ */
 function buildMock(){
@@ -865,7 +959,7 @@ function buildMock(){
   return {start:Date.now(),GR:gr.map(q=>q.id),VO:vo.map(q=>q.id),OR:ml.concat(cs).map(q=>q.id),RC:ps.id,CO:tp.id,MS:ms.id,ans:{},ord:{},tab:"CO"}}
 VIEWS.mock=()=>{
   const pr=P();
-  if(!pr.run.mock){app.innerHTML=`<div class="card pop">${ara("هذا اختبار تجريبي مثل الاختبار المركزي. خذي نفساً عميقاً، ستنجحين!","hello")}
+  if(!pr.run.mock){app.innerHTML=`<div class="card pop">${ara("هذا اختبار تجريبي مثل الاختبار النهائي. خذي نفساً عميقاً، ستنجحين!","hello")}
    <table><tr><th>القسم</th><th>الأسئلة</th><th>الدرجة</th></tr>${[["التعبير","فقرة لا تقل عن 60 كلمة",8],["الفهم القرائي","نص و9 أسئلة",9],["القواعد","18 سؤالاً",9],["المفردات","12 سؤالاً + مطابقة",9],["الإملاء","10 أسئلة",5]].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="num">${r[2]}</td></tr>`).join("")}</table>
    <p class="muted small">الوقت ساعتان. لا تلميحات ولا شرح أثناء الاختبار، ويمكنكِ التنقل بين الأقسام وتغيير إجاباتكِ قبل التسليم.</p>
    <div class="row"><button class="btn" id="st" type="button">ابدئي الاختبار</button><button class="btn ghost" id="bk" type="button">رجوع</button></div></div>
@@ -906,17 +1000,21 @@ async function gradeMock(){
   const total=Object.values(sec).reduce((a,b)=>a+b,0);
   for(const k of Object.keys(lost)){const ids=[...M.GR,...M.VO,...M.OR].filter(id=>QID[id].s===k);if(ids.length&&ids.every(id=>M.ans[id]!==QID[id].a)&&stOf(k)==="ms")setM(k,thr()-1)}
   if(M.ans.CO){pr.writing.push({topic:t.id,u:t.u,date:today(),n:wordsOf(M.ans.CO).length,total:w.total,scores:w.scores,src:w.src+"-mock",text:M.ans.CO.slice(0,1500)})}
+  for(const id of [...M.GR,...M.VO,...M.OR])if(M.ans[id]!=null)noteAnswer(QID[id],M.ans[id]===QID[id].a);
   const rec={date:today(),total,sec,ids:[...M.GR,...M.VO,...M.OR],lost,snap:M};pr.mocks.push(rec);delete pr.run.mock;save();go("mockResult",pr.mocks.length-1)}
-function mockChart(ms){if(ms.length<2)return `<p>آخر نتيجة: <b class="en">${ms[ms.length-1].total} / 40</b></p>`;const W=560,H=160,pad=30;const xs=i=>pad+i*(W-2*pad)/(ms.length-1),ys=v=>H-pad-(v/40)*(H-2*pad);
-  return `<div class="tbl"><svg viewBox="0 0 ${W} ${H}" style="width:100%;min-width:300px;direction:ltr" role="img" aria-label="تطور الدرجات">${[0,20,40].map(v=>`<line x1="${pad}" x2="${W-pad}" y1="${ys(v)}" y2="${ys(v)}" stroke="var(--line)"/><text x="4" y="${ys(v)+4}" font-size="11" fill="var(--muted)">${v}</text>`).join("")}<polyline fill="none" stroke="var(--accent)" stroke-width="3" points="${ms.map((m,i)=>xs(i)+","+ys(m.total)).join(" ")}"/>${ms.map((m,i)=>`<circle cx="${xs(i)}" cy="${ys(m.total)}" r="${i===ms.length-1?6:4}" fill="var(--accent)"/><text x="${xs(i)}" y="${ys(m.total)-10}" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ink)">${m.total}</text>`).join("")}</svg></div>`}
-VIEWS.mockResult=i=>{
+function mockChart(ms){const W=400,H=170,L=30,R=390,T=20,B=140;const n=ms.length;const xs=i=>n<2?(L+R)/2:L+10+i*(R-L-20)/(n-1),ys=v=>B-(v/40)*(B-T);
+  const pts=ms.map((m,i)=>[xs(i),ys(m.total)]);const ln=pts.map((q,i)=>(i?"L":"M")+q[0].toFixed(1)+" "+q[1].toFixed(1)).join("");
+  return `<div class="line"><svg viewBox="0 0 ${W} ${H+8}" style="direction:ltr" role="img" aria-label="تطور الدرجات"><defs><linearGradient id="mcg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B6CF6" stop-opacity=".3"/><stop offset="1" stop-color="#3B6CF6" stop-opacity="0"/></linearGradient></defs>
+   ${[0,20,40].map(v=>`<line x1="${L}" x2="${R}" y1="${ys(v)}" y2="${ys(v)}" stroke="var(--line)"/><text x="${L-6}" y="${ys(v)+4}" text-anchor="end" font-family="Nunito,sans-serif" font-size="11" fill="var(--muted)">${v}</text>`).join("")}
+   ${n>1?`<path d="${ln}L${pts[n-1][0]} ${B}L${pts[0][0]} ${B}Z" fill="url(#mcg)"/><path d="${ln}" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round"/>`:""}
+   ${pts.map((q,i)=>`<circle cx="${q[0]}" cy="${q[1]}" r="${i===n-1?5.5:4}" fill="var(--accent)"/><text x="${q[0]}" y="${q[1]-10}" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="var(--ink)">${ms[i].total}</text><text x="${q[0]}" y="${H+4}" text-anchor="middle" font-family="Nunito,sans-serif" font-size="11" fill="var(--muted)">${i+1}</text>`).join("")}</svg></div>`}VIEWS.mockResult=i=>{
   const pr=P(),m=pr.mocks[i];const worst=Object.entries(m.lost).sort((a,b)=>b[1]-a[1]).slice(0,5);
   app.innerHTML=`<div class="card pop">${ara(`مجموعكِ <b class="en">${m.total} / 40</b>. ${m.total>=32?"نتيجة ممتازة!":m.total>=24?"نتيجة جيدة، وأمامكِ فرصة لتتحسني أكثر.":"كل اختبار تجريبي يقرّبكِ من هدفكِ. لنركّز على المهارات أدناه."}`,m.total>=24?"party":"cheer")}
    <div class="bars">${ORDER.map(s=>`<div class="barrow"><span class="small">${SEC[s]}</span><span class="track"><i style="width:${m.sec[s]/MARKS[s]*100}%"></i></span><span class="v">${m.sec[s]} / ${MARKS[s]}</span></div>`).join("")}</div></div>
   <div class="card"><h3>تطور درجاتكِ</h3>${mockChart(pr.mocks)}</div>
   <div class="card"><h3>أكثر المهارات التي خسرتِ فيها درجات</h3><div class="skills">${worst.map(([k,v])=>`<button class="skill" type="button" data-sk="${k}"><span class="dot d-${stOf(k)}"></span><span class="nm">${esc(D.skills[k]?.ar||k)} <span class="muted small">· ${SEC[secOf(k)]}</span></span><span class="muted small">−${v} · تدرّبي</span></button>`).join("")}</div></div>
-  <div class="row"><button class="btn" id="rv" type="button">راجعي إجاباتكِ</button><button class="btn ghost" id="hm" type="button">رحلتي</button></div>`;
-  wireSkillList();$("#hm").onclick=()=>go("home");$("#rv").onclick=()=>go("mockReview",i);
+  <div class="row"><button class="btn" id="rv" type="button">راجعي إجاباتكِ</button>${mistakesBtn()}<button class="btn ghost" id="hm" type="button">رحلتي</button></div>`;
+  wireSkillList();wireMistakesBtn();$("#hm").onclick=()=>go("home");$("#rv").onclick=()=>go("mockReview",i);
 };
 VIEWS.mockReview=i=>{const m=P().mocks[i],M=m.snap;
   const row=id=>{const q=QID[id];const a=M.ans[id];return `<div class="card"><div class="qstem" style="font-size:17px">${esc(q.stem)}</div><p class="en-block">${a!=null?`<span class="${a===q.a?"":"strike"}">${esc(q.o[a])}</span>`:"<span class='muted'>—</span>"}${a!==q.a?` → <b style="color:var(--good)">${esc(q.o[q.a])}</b>`:" ✓"}</p><p class="small muted">${esc(q.e)}</p></div>`};
